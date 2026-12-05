@@ -4,6 +4,7 @@ import json
 import pathlib
 import tempfile
 import unittest
+from unittest import mock
 from urllib.parse import urlsplit, parse_qs
 
 from altcoin_reversal_cli import run
@@ -71,6 +72,25 @@ class TechnicalWatchTests(unittest.TestCase):
         self.assertIn('Sources:', sent[0])
         self.assertFalse(summary['buy_authorized'])
         self.assertEqual(self.saved[-1], updated)
+
+    def test_missing_paper_plan_omits_that_section_without_dropping_the_watch(self):
+        report, fetch = fixture()
+        sent = []
+        with mock.patch('strategy_lab.plan', return_value=None):
+            _, summary = self.deliver(report, fetch, sender=lambda text: sent.append(text) or True)
+        self.assertEqual(summary['suppressed'], {})
+        self.assertEqual(summary['delivered'], 1)
+        self.assertNotIn('PAPER PLAN', sent[0])
+        self.assertNotIn('PAPER RESEARCH PLAN', sent[0])
+        self.assertIn('NOT APPROVED FOR PURCHASE', sent[0])
+        self.assertFalse(summary['buy_authorized'])
+
+    def test_missing_paper_plan_does_not_bypass_the_order_book_screen(self):
+        report, fetch = fixture(thin=True)
+        sent = []
+        with mock.patch('strategy_lab.plan', return_value=None):
+            _, summary = self.deliver(report, fetch, sender=lambda text: sent.append(text) or True)
+        self.assertEqual((summary['delivered'], sent), (0, []))
 
     def test_replayed_bounded_paper_plan_is_explicitly_experimental(self):
         report, fetch = fixture()

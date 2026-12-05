@@ -29,7 +29,7 @@ Telegram chat. Nothing here is investment advice, and **profitability is NOT EST
    CRITICAL SYSTEM FAILURE (only when the core scan did not succeed).
 
 ## Test before every PR
-`python -m unittest discover -s tests` (1119 tests on this branch; CI runs `test` and
+`python -m unittest discover -s tests` (1121 tests on this branch; CI runs `test` and
 `regression`). New behaviour needs tests, including failure and abuse cases; check a test
 can fail by temporarily breaking the code it guards.
 
@@ -80,6 +80,9 @@ Discovery headline now matches the pool: NEW TOKEN DISCOVERY only when the pool 
 `reversal_backtest_report.py` + workflow `reversal-backtest.yml`: read-only fee-adjusted walk-forward of the Gate reversal rule on 10 pairs (1h, 4h) with an enter-every-window baseline; signals closer than one horizon count once; under 30 independent signals it says INSUFFICIENT SAMPLE. It also splits results by BTC regime (FALLING/SIDEWAYS/RISING from a fixed 24-bar +-3% rule, not tuned), prints `variants_tested` (every pooled test and slice counts) and raises the significance bar with that count. Output is `BACKTEST` log lines; no state, no gate change.
 Plain-language messages: INVALIDATED SETUP (`technical_followup.invalidation_text`), the BOT HEALTH cadence-gap note, the failure messages and the delivery test now open with an `IN PLAIN ENGLISH` block (what happened, what to do, "has NOT bought or sold"), then DETAILS and LIMITS. First-line labels and all safety statements are unchanged; tests in `tests/test_plain_language_messages.py`. Keep any new message in this style: no jargon, say what to do.
 Health report shows `Scan gap:` (hours between the previous completed scan and this one, from the cadence guard report; unknown if missing). It is the visible measure of how many cron slots GitHub skipped.
+Merged #133 (keep-alive dispatcher) and #134 (token identity via DexScreener first).
+Reversal watches on 1d/1w charts with no paper plan were dropped as `TypeError` in `technical_delivery.suppressed`;
+`technical_watch.message` now omits only the paper-plan section. Screens and caps are unchanged.
 Open: ATL missing-data PR (on-chain facts, Gate hourly low-day candles, "Checked / Needs a human / Not verified yet" message sections). The 4 items needing a human stay human: first-trade provenance, migration/split inventory, independent full history, circulating-supply vesting. Older open PRs #101, #100, #80, #58, #50, #48,
 #46, #45, #4 are the owner's; #101/#100 look superseded. Do not close or merge them
 without asking.
@@ -91,6 +94,9 @@ and LP lock, holders and live sell quote unverified for all 10. The outcome trac
 signals again (`priced: 1`). GeckoTerminal free quota is the main constraint.
 GitHub's scheduler also skips many cron runs (one scheduled scan in about six hours was
 observed), which is outside this repo's control.
+
+## Pattern study status (5 Dec 2026, run 47508507527)
+348 outcomes measured (200 needed): no feature separated winners from losers on unseen later pools.
 
 ## Next steps, in order
 1. Check the next scans: look for `Pattern study` lines (outcomes measured/200) and `owner_control` in the Filter audit.
