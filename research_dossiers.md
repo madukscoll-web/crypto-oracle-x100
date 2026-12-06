@@ -2,31 +2,33 @@
 
 Research only. No BUY approval, orders or assumed fills.
 
-Observed UTC: 2026-12-06T13:11:38.020731+00:00
+Observed UTC: 2026-12-06T14:30:14.173071+00:00
 
-## ALGO_USDT | 1d
+## ETH_USDT | 1h
 
 **RESEARCH_ONLY_NOT_APPROVED**
 
 | Item | Recorded evidence |
 |---|---|
-| Last closed candle | 0.13109 USDT |
-| Conditional trigger reference | 0.11042 USDT |
-| Invalidation reference | 0.06917 USDT |
-| Volume / baseline | 8.998x |
+| Last closed candle | 1418.12 USDT |
+| Conditional trigger reference | 1454.0 USDT |
+| Invalidation reference | 1299.51 USDT |
+| Volume / baseline | 1.191x |
 
 Require a fresh close/retest and volume; no entry or fill is inferred. Next closed candle and before acting; withdraw on invalidation or adverse evidence.
 
 Exact Gate Spot pair; independent on-chain identity is not established.
 
 PROJECT FUNDAMENTALS — evidence-labelled, not approval
-Use/value: Algorand is a scalable, secure, and decentralized digital currency and smart contract platform. Its protocol uses a variation of Proof-of-Stake ( [PROVIDER_REPORTED_UNVERIFIED]
+Use/value: Ethereum is a global, open-source platform for decentralized applications. In other words, it is a decentralized blockchain platform that enables [PROVIDER_REPORTED_UNVERIFIED]
 Token value capture: UNKNOWN
-Supply circ/max: 9.085B/10B; FDV/cap: 1 [PROVIDER_REPORTED_UNVERIFIED].
+Supply circ/max: 122.3M/UNKNOWN; FDV/cap: 1 [PROVIDER_REPORTED_UNVERIFIED].
 Unlocks 30/90/365d, founder vesting, paying users and revenue: UNKNOWN.
-Context retrieved UTC: 2026-12-06T13:11:22.335719+00:00
-NEWS: NO_MATCH_IN_FETCHED_FEEDS (not safety or an entry signal).
-Coverage is limited; absence of a match is not a clean news check.
+Context retrieved UTC: 2026-12-06T14:30:02.056943+00:00
+NEWS: POSSIBLE_NAME_MATCH (not safety or an entry signal).
+CoinDesk: Ethereum puts quantum security first, shelves centerpiece of its 2027 upgrade
+2026-12-04T15:10:31+00:00 | https://www.coindesk.com/tech/2026/12/04/ethereum-puts-quantum-security-first-shelves-centerpiece-of-its-2027-upgrade
+Name match only; contract/catalyst and price reaction unverified.
 
 ### Outstanding evidence
 
@@ -38,33 +40,33 @@ Coverage is limited; absence of a match is not a clean news check.
 
 ### Source observations
 
-- https://api.gateio.ws/api/v4/spot/currency_pairs/ALGO_USDT | retrieved 2026-12-06T13:11:09.814086+00:00 | raw SHA-256 805656cfeecd14beb125c19a1a48cf486edf2ce21ea3f7b850eacb6fc210c5e1
-- https://api.gateio.ws/api/v4/spot/candlesticks?currency_pair=ALGO_USDT&interval=1d&limit=1000 | retrieved 2026-12-06T13:11:10.819463+00:00 | raw SHA-256 895120f8f4262062f2e3decbbe0c042df0f6846a4b6f4ee6dba163ef61bfeabf
+- https://api.gateio.ws/api/v4/spot/currency_pairs/ETH_USDT | retrieved 2026-12-06T14:29:29.051943+00:00 | raw SHA-256 5cb00e7bb3477caa18ddb6724f77d4a695389311508d20f9cd00bc712d8c6207
+- https://api.gateio.ws/api/v4/spot/candlesticks?currency_pair=ETH_USDT&interval=1h&limit=1000 | retrieved 2026-12-06T14:29:30.080278+00:00 | raw SHA-256 083e2e03d65d532cac705f857373149d5ceeefb52a56df42a540528fa858c602
 
 Raw candles, project context and screening observations remain in the accompanying JSON reports.
 
-## ADA_USDT | 1h
+## FIL_USDT | 1h
 
 **RESEARCH_ONLY_NOT_APPROVED**
 
 | Item | Recorded evidence |
 |---|---|
-| Last closed candle | 0.12749 USDT |
-| Conditional trigger reference | 0.12506 USDT |
-| Invalidation reference | 0.1156 USDT |
-| Volume / baseline | 2.158x |
+| Last closed candle | 0.4078 USDT |
+| Conditional trigger reference | 0.4179 USDT |
+| Invalidation reference | 0.3902 USDT |
+| Volume / baseline | 1.761x |
 
 Require a fresh close/retest and volume; no entry or fill is inferred. Next closed candle and before acting; withdraw on invalidation or adverse evidence.
 
 Exact Gate Spot pair; independent on-chain identity is not established.
 
 PROJECT FUNDAMENTALS — evidence-labelled, not approval
-Use/value: Cardano is a blockchain platform built on academic research that enables smart contracts and decentralized applications while using significantly [PROVIDER_REPORTED_UNVERIFIED]
+Use/value: UNKNOWN [UNKNOWN]
 Token value capture: UNKNOWN
-Supply circ/max: 37.6B/45B; FDV/cap: 1.197 [PROVIDER_REPORTED_UNVERIFIED].
+Supply circ/max: UNKNOWN/UNKNOWN; FDV/cap: UNKNOWN [UNKNOWN].
 Unlocks 30/90/365d, founder vesting, paying users and revenue: UNKNOWN.
-Context retrieved UTC: 2026-12-06T13:11:22.335719+00:00
-NEWS: NO_MATCH_IN_FETCHED_FEEDS (not safety or an entry signal).
+Context retrieved UTC: 2026-12-06T14:30:02.056943+00:00
+NEWS: IDENTITY_OR_FEED_UNAVAILABLE (not safety or an entry signal).
 Coverage is limited; absence of a match is not a clean news check.
 
 ### Outstanding evidence
@@ -77,33 +79,33 @@ Coverage is limited; absence of a match is not a clean news check.
 
 ### Source observations
 
-- https://api.gateio.ws/api/v4/spot/currency_pairs/ADA_USDT | retrieved 2026-12-06T13:10:48.715425+00:00 | raw SHA-256 aa620dc41b794a7a6a4541e8a583da94fb0c3bd0ec5634c6bad67cd3feb9e967
-- https://api.gateio.ws/api/v4/spot/candlesticks?currency_pair=ADA_USDT&interval=1h&limit=1000 | retrieved 2026-12-06T13:10:49.677536+00:00 | raw SHA-256 8f66a05bb2eaba715968ab755825e6609f2f6a74cac81fe44e9d5cdaca24be65
+- https://api.gateio.ws/api/v4/spot/currency_pairs/FIL_USDT | retrieved 2026-12-06T14:29:30.967864+00:00 | raw SHA-256 a6ae955b05410479e4f46347fcfeda748f98c448f33290c4e4ce8e939bdbae93
+- https://api.gateio.ws/api/v4/spot/candlesticks?currency_pair=FIL_USDT&interval=1h&limit=1000 | retrieved 2026-12-06T14:29:32.059115+00:00 | raw SHA-256 ef5fec3dbe2d2b74e23970b1eabeee1fb134927e013c4feb66b11212632b9f3e
 
 Raw candles, project context and screening observations remain in the accompanying JSON reports.
 
-## AVAX_USDT | 1h
+## HBAR_USDT | 1h
 
 **RESEARCH_ONLY_NOT_APPROVED**
 
 | Item | Recorded evidence |
 |---|---|
-| Last closed candle | 5.647 USDT |
-| Conditional trigger reference | 5.545 USDT |
-| Invalidation reference | 5.106 USDT |
-| Volume / baseline | 2.93x |
+| Last closed candle | 0.05032 USDT |
+| Conditional trigger reference | 0.05537 USDT |
+| Invalidation reference | 0.04514 USDT |
+| Volume / baseline | 1.225x |
 
 Require a fresh close/retest and volume; no entry or fill is inferred. Next closed candle and before acting; withdraw on invalidation or adverse evidence.
 
 Exact Gate Spot pair; independent on-chain identity is not established.
 
 PROJECT FUNDAMENTALS — evidence-labelled, not approval
-Use/value: Avalanche network utility: AVAX pays Primary Network fees and secures staking. [PRIMARY_DOCUMENTATION_REVIEWED_NOT_CORROBORATED]
-Token value capture: Primary Network fees are burned; staking rewards mint AVAX. Burning alone does not guarantee falling supply or price appreciation.
-Supply circ/max: 446.9M/720M; FDV/cap: 1.056 [PROVIDER_REPORTED_UNVERIFIED].
+Use/value: UNKNOWN [UNKNOWN]
+Token value capture: UNKNOWN
+Supply circ/max: UNKNOWN/UNKNOWN; FDV/cap: UNKNOWN [UNKNOWN].
 Unlocks 30/90/365d, founder vesting, paying users and revenue: UNKNOWN.
-Context retrieved UTC: 2026-12-06T13:11:22.335719+00:00
-NEWS: NO_MATCH_IN_FETCHED_FEEDS (not safety or an entry signal).
+Context retrieved UTC: 2026-12-06T14:30:02.056943+00:00
+NEWS: IDENTITY_OR_FEED_UNAVAILABLE (not safety or an entry signal).
 Coverage is limited; absence of a match is not a clean news check.
 
 ### Outstanding evidence
@@ -116,8 +118,8 @@ Coverage is limited; absence of a match is not a clean news check.
 
 ### Source observations
 
-- https://api.gateio.ws/api/v4/spot/currency_pairs/AVAX_USDT | retrieved 2026-12-06T13:10:52.640173+00:00 | raw SHA-256 5c0c509f7de488b7d98edd2809d91f227789cb4e24bc83f36dbad97d0412e403
-- https://api.gateio.ws/api/v4/spot/candlesticks?currency_pair=AVAX_USDT&interval=1h&limit=1000 | retrieved 2026-12-06T13:10:53.644075+00:00 | raw SHA-256 640cf9d3f53a645a0e497d59862dcf269f60167226e5f1caa356b7e989f38cae
+- https://api.gateio.ws/api/v4/spot/currency_pairs/HBAR_USDT | retrieved 2026-12-06T14:29:32.956220+00:00 | raw SHA-256 3866171b2a9e5aa4fad5898d155c7903ca4f1799a1dfab5e0ae88e8bb705aebf
+- https://api.gateio.ws/api/v4/spot/candlesticks?currency_pair=HBAR_USDT&interval=1h&limit=1000 | retrieved 2026-12-06T14:29:34.126740+00:00 | raw SHA-256 7af63dc06735aed800ea450302b684b8d499b46dcb948408c0cb241d2eefd120
 
 Raw candles, project context and screening observations remain in the accompanying JSON reports.
 
