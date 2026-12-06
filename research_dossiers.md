@@ -2,109 +2,29 @@
 
 Research only. No BUY approval, orders or assumed fills.
 
-Observed UTC: 2026-12-06T15:50:41.559417+00:00
+Observed UTC: 2026-12-06T17:12:24.720942+00:00
 
-## SOL_USDT | 1h
+## ALGO_USDT | 1d
 
 **RESEARCH_ONLY_NOT_APPROVED**
 
 | Item | Recorded evidence |
 |---|---|
-| Last closed candle | 61.1 USDT |
-| Conditional trigger reference | 62.14 USDT |
-| Invalidation reference | 55.41 USDT |
-| Volume / baseline | 1.078x |
+| Last closed candle | 0.13109 USDT |
+| Conditional trigger reference | 0.11042 USDT |
+| Invalidation reference | 0.06917 USDT |
+| Volume / baseline | 8.998x |
 
 Require a fresh close/retest and volume; no entry or fill is inferred. Next closed candle and before acting; withdraw on invalidation or adverse evidence.
 
 Exact Gate Spot pair; independent on-chain identity is not established.
 
 PROJECT FUNDAMENTALS — evidence-labelled, not approval
-Use/value: Solana is a high-performance Layer 1 blockchain designed for mass adoption by providing a fast, secure, and low-cost environment for decentralize [PROVIDER_REPORTED_UNVERIFIED]
+Use/value: Algorand is a scalable, secure, and decentralized digital currency and smart contract platform. Its protocol uses a variation of Proof-of-Stake ( [PROVIDER_REPORTED_UNVERIFIED]
 Token value capture: UNKNOWN
-Supply circ/max: 593.1M/UNKNOWN; FDV/cap: 1.077 [PROVIDER_REPORTED_UNVERIFIED].
+Supply circ/max: 9.085B/10B; FDV/cap: 1 [PROVIDER_REPORTED_UNVERIFIED].
 Unlocks 30/90/365d, founder vesting, paying users and revenue: UNKNOWN.
-Context retrieved UTC: 2026-12-06T15:50:25.191805+00:00
-NEWS: POSSIBLE_NAME_MATCH (not safety or an entry signal).
-Cointelegraph: ‘Memecoins had to walk’ so tokenized RWAs could run: Solana exec
-2026-12-04T20:39:45+00:00 | https://cointelegraph.com/interview/memecoins-had-to-walk-so-tokenized-rwas-could-run-solana-exec
-Name match only; contract/catalyst and price reaction unverified.
-
-### Outstanding evidence
-
-- Independent security/authority and sellability review
-- Adjusted beneficial ownership and pool controls where applicable
-- Primary/independent circulating supply and unlock evidence
-- Fresh order-specific fees, slippage and funded execution evidence
-- Strategy calibration; no validated profitability or success probability
-
-### Source observations
-
-- https://api.gateio.ws/api/v4/spot/currency_pairs/SOL_USDT | retrieved 2026-12-06T15:49:54.266158+00:00 | raw SHA-256 2c4e4610433484120c9d17d40bec9ece62d379877bc9aab56d7e8e62f18b7f45
-- https://api.gateio.ws/api/v4/spot/candlesticks?currency_pair=SOL_USDT&interval=1h&limit=1000 | retrieved 2026-12-06T15:49:55.370398+00:00 | raw SHA-256 ea4029e0cf47529e7a23fc84df065c74228339c522998ae855c1c4c0f5bd6074
-
-Raw candles, project context and screening observations remain in the accompanying JSON reports.
-
-## SUI_USDT | 1h
-
-**RESEARCH_ONLY_NOT_APPROVED**
-
-| Item | Recorded evidence |
-|---|---|
-| Last closed candle | 0.5915 USDT |
-| Conditional trigger reference | 0.6006 USDT |
-| Invalidation reference | 0.5447 USDT |
-| Volume / baseline | 1.033x |
-
-Require a fresh close/retest and volume; no entry or fill is inferred. Next closed candle and before acting; withdraw on invalidation or adverse evidence.
-
-Exact Gate Spot pair; independent on-chain identity is not established.
-
-PROJECT FUNDAMENTALS — evidence-labelled, not approval
-Use/value: Sui s a Layer 1 blockchain developed by Mysten Labs, a team founded by former lead engineers from Meta’s blockchain research division. It is desi [PROVIDER_REPORTED_UNVERIFIED]
-Token value capture: UNKNOWN
-Supply circ/max: 4.16B/10B; FDV/cap: 2.404 [PROVIDER_REPORTED_UNVERIFIED].
-Unlocks 30/90/365d, founder vesting, paying users and revenue: UNKNOWN.
-Context retrieved UTC: 2026-12-06T15:50:25.191805+00:00
-NEWS: IDENTITY_OR_FEED_UNAVAILABLE (not safety or an entry signal).
-Coverage is limited; absence of a match is not a clean news check.
-
-### Outstanding evidence
-
-- Independent security/authority and sellability review
-- Adjusted beneficial ownership and pool controls where applicable
-- Primary/independent circulating supply and unlock evidence
-- Fresh order-specific fees, slippage and funded execution evidence
-- Strategy calibration; no validated profitability or success probability
-
-### Source observations
-
-- https://api.gateio.ws/api/v4/spot/currency_pairs/SUI_USDT | retrieved 2026-12-06T15:49:56.214131+00:00 | raw SHA-256 282b698208eccd153fec13ec8e6823a4afc128f34b1f30e425c8931bcdffc23c
-- https://api.gateio.ws/api/v4/spot/candlesticks?currency_pair=SUI_USDT&interval=1h&limit=1000 | retrieved 2026-12-06T15:49:57.241029+00:00 | raw SHA-256 793944e65ed6e37830e490ff05cdf5028851217687eec87737640dcf75a8c4e8
-
-Raw candles, project context and screening observations remain in the accompanying JSON reports.
-
-## UNI_USDT | 1h
-
-**RESEARCH_ONLY_NOT_APPROVED**
-
-| Item | Recorded evidence |
-|---|---|
-| Last closed candle | 4.023 USDT |
-| Conditional trigger reference | 4.086 USDT |
-| Invalidation reference | 3.66 USDT |
-| Volume / baseline | 1.072x |
-
-Require a fresh close/retest and volume; no entry or fill is inferred. Next closed candle and before acting; withdraw on invalidation or adverse evidence.
-
-Exact Gate Spot pair; independent on-chain identity is not established.
-
-PROJECT FUNDAMENTALS — evidence-labelled, not approval
-Use/value: UNI is the governance token for Uniswap, an Automated Market Marker DEX on the Ethereum blockchain. The UNI token allows token holders to partici [PROVIDER_REPORTED_UNVERIFIED]
-Token value capture: UNKNOWN
-Supply circ/max: 606.4M/1B; FDV/cap: 1.459 [PROVIDER_REPORTED_UNVERIFIED].
-Unlocks 30/90/365d, founder vesting, paying users and revenue: UNKNOWN.
-Context retrieved UTC: 2026-12-06T15:50:25.191805+00:00
+Context retrieved UTC: 2026-12-06T17:12:09.790101+00:00
 NEWS: NO_MATCH_IN_FETCHED_FEEDS (not safety or an entry signal).
 Coverage is limited; absence of a match is not a clean news check.
 
@@ -118,8 +38,86 @@ Coverage is limited; absence of a match is not a clean news check.
 
 ### Source observations
 
-- https://api.gateio.ws/api/v4/spot/currency_pairs/UNI_USDT | retrieved 2026-12-06T15:50:00.121225+00:00 | raw SHA-256 0c9e590aa3941f296914bb8757d1a84230493ec2fcb7d72627187927dbf01a42
-- https://api.gateio.ws/api/v4/spot/candlesticks?currency_pair=UNI_USDT&interval=1h&limit=1000 | retrieved 2026-12-06T15:50:01.220363+00:00 | raw SHA-256 36fc550c7ce9dc43f69baa75c10cb5819d6056cd86a4f473749e4e02783521f1
+- https://api.gateio.ws/api/v4/spot/currency_pairs/ALGO_USDT | retrieved 2026-12-06T17:12:01.078278+00:00 | raw SHA-256 805656cfeecd14beb125c19a1a48cf486edf2ce21ea3f7b850eacb6fc210c5e1
+- https://api.gateio.ws/api/v4/spot/candlesticks?currency_pair=ALGO_USDT&interval=1d&limit=1000 | retrieved 2026-12-06T17:12:02.063000+00:00 | raw SHA-256 c594e4b52cd7c591932675ea80a227c2a4a7ae9cbe254addb43473a14ad05a2f
+
+Raw candles, project context and screening observations remain in the accompanying JSON reports.
+
+## AVAX_USDT | 1h
+
+**RESEARCH_ONLY_NOT_APPROVED**
+
+| Item | Recorded evidence |
+|---|---|
+| Last closed candle | 5.735 USDT |
+| Conditional trigger reference | 5.753 USDT |
+| Invalidation reference | 5.28 USDT |
+| Volume / baseline | 1.852x |
+
+Require a fresh close/retest and volume; no entry or fill is inferred. Next closed candle and before acting; withdraw on invalidation or adverse evidence.
+
+Exact Gate Spot pair; independent on-chain identity is not established.
+
+PROJECT FUNDAMENTALS — evidence-labelled, not approval
+Use/value: Avalanche network utility: AVAX pays Primary Network fees and secures staking. [PRIMARY_DOCUMENTATION_REVIEWED_NOT_CORROBORATED]
+Token value capture: Primary Network fees are burned; staking rewards mint AVAX. Burning alone does not guarantee falling supply or price appreciation.
+Supply circ/max: 446.9M/720M; FDV/cap: 1.056 [PROVIDER_REPORTED_UNVERIFIED].
+Unlocks 30/90/365d, founder vesting, paying users and revenue: UNKNOWN.
+Context retrieved UTC: 2026-12-06T17:12:09.790101+00:00
+NEWS: NO_MATCH_IN_FETCHED_FEEDS (not safety or an entry signal).
+Coverage is limited; absence of a match is not a clean news check.
+
+### Outstanding evidence
+
+- Independent security/authority and sellability review
+- Adjusted beneficial ownership and pool controls where applicable
+- Primary/independent circulating supply and unlock evidence
+- Fresh order-specific fees, slippage and funded execution evidence
+- Strategy calibration; no validated profitability or success probability
+
+### Source observations
+
+- https://api.gateio.ws/api/v4/spot/currency_pairs/AVAX_USDT | retrieved 2026-12-06T17:11:49.357916+00:00 | raw SHA-256 5c0c509f7de488b7d98edd2809d91f227789cb4e24bc83f36dbad97d0412e403
+- https://api.gateio.ws/api/v4/spot/candlesticks?currency_pair=AVAX_USDT&interval=1h&limit=1000 | retrieved 2026-12-06T17:11:50.226118+00:00 | raw SHA-256 e8803631f090a838ce1011bc8cc92c1ae53929f46652a354fc84cb66fe75542f
+
+Raw candles, project context and screening observations remain in the accompanying JSON reports.
+
+## XRP_USDT | 1h
+
+**RESEARCH_ONLY_NOT_APPROVED**
+
+| Item | Recorded evidence |
+|---|---|
+| Last closed candle | 0.7807 USDT |
+| Conditional trigger reference | 0.7852 USDT |
+| Invalidation reference | 0.7267 USDT |
+| Volume / baseline | 1.18x |
+
+Require a fresh close/retest and volume; no entry or fill is inferred. Next closed candle and before acting; withdraw on invalidation or adverse evidence.
+
+Exact Gate Spot pair; independent on-chain identity is not established.
+
+PROJECT FUNDAMENTALS — evidence-labelled, not approval
+Use/value: UNKNOWN [UNKNOWN]
+Token value capture: UNKNOWN
+Supply circ/max: UNKNOWN/UNKNOWN; FDV/cap: UNKNOWN [UNKNOWN].
+Unlocks 30/90/365d, founder vesting, paying users and revenue: UNKNOWN.
+Context retrieved UTC: 2026-12-06T17:12:09.790101+00:00
+NEWS: IDENTITY_OR_FEED_UNAVAILABLE (not safety or an entry signal).
+Coverage is limited; absence of a match is not a clean news check.
+
+### Outstanding evidence
+
+- Independent security/authority and sellability review
+- Adjusted beneficial ownership and pool controls where applicable
+- Primary/independent circulating supply and unlock evidence
+- Fresh order-specific fees, slippage and funded execution evidence
+- Strategy calibration; no validated profitability or success probability
+
+### Source observations
+
+- https://api.gateio.ws/api/v4/spot/currency_pairs/XRP_USDT | retrieved 2026-12-06T17:11:42.449419+00:00 | raw SHA-256 00a39a1e8f8a16f02e5563b8d29a3a00d069eda76a4940af92ee9f65841c4f7f
+- https://api.gateio.ws/api/v4/spot/candlesticks?currency_pair=XRP_USDT&interval=1h&limit=1000 | retrieved 2026-12-06T17:11:43.320890+00:00 | raw SHA-256 511896df7060bfa99e445cee23cdc10887686316db14cd14d31cc3113c2f4ecc
 
 Raw candles, project context and screening observations remain in the accompanying JSON reports.
 
