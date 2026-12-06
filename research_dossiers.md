@@ -2,32 +2,32 @@
 
 Research only. No BUY approval, orders or assumed fills.
 
-Observed UTC: 2026-12-06T14:30:14.173071+00:00
+Observed UTC: 2026-12-06T15:50:41.559417+00:00
 
-## ETH_USDT | 1h
+## SOL_USDT | 1h
 
 **RESEARCH_ONLY_NOT_APPROVED**
 
 | Item | Recorded evidence |
 |---|---|
-| Last closed candle | 1418.12 USDT |
-| Conditional trigger reference | 1454.0 USDT |
-| Invalidation reference | 1299.51 USDT |
-| Volume / baseline | 1.191x |
+| Last closed candle | 61.1 USDT |
+| Conditional trigger reference | 62.14 USDT |
+| Invalidation reference | 55.41 USDT |
+| Volume / baseline | 1.078x |
 
 Require a fresh close/retest and volume; no entry or fill is inferred. Next closed candle and before acting; withdraw on invalidation or adverse evidence.
 
 Exact Gate Spot pair; independent on-chain identity is not established.
 
 PROJECT FUNDAMENTALS — evidence-labelled, not approval
-Use/value: Ethereum is a global, open-source platform for decentralized applications. In other words, it is a decentralized blockchain platform that enables [PROVIDER_REPORTED_UNVERIFIED]
+Use/value: Solana is a high-performance Layer 1 blockchain designed for mass adoption by providing a fast, secure, and low-cost environment for decentralize [PROVIDER_REPORTED_UNVERIFIED]
 Token value capture: UNKNOWN
-Supply circ/max: 122.3M/UNKNOWN; FDV/cap: 1 [PROVIDER_REPORTED_UNVERIFIED].
+Supply circ/max: 593.1M/UNKNOWN; FDV/cap: 1.077 [PROVIDER_REPORTED_UNVERIFIED].
 Unlocks 30/90/365d, founder vesting, paying users and revenue: UNKNOWN.
-Context retrieved UTC: 2026-12-06T14:30:02.056943+00:00
+Context retrieved UTC: 2026-12-06T15:50:25.191805+00:00
 NEWS: POSSIBLE_NAME_MATCH (not safety or an entry signal).
-CoinDesk: Ethereum puts quantum security first, shelves centerpiece of its 2027 upgrade
-2026-12-04T15:10:31+00:00 | https://www.coindesk.com/tech/2026/12/04/ethereum-puts-quantum-security-first-shelves-centerpiece-of-its-2027-upgrade
+Cointelegraph: ‘Memecoins had to walk’ so tokenized RWAs could run: Solana exec
+2026-12-04T20:39:45+00:00 | https://cointelegraph.com/interview/memecoins-had-to-walk-so-tokenized-rwas-could-run-solana-exec
 Name match only; contract/catalyst and price reaction unverified.
 
 ### Outstanding evidence
@@ -40,32 +40,32 @@ Name match only; contract/catalyst and price reaction unverified.
 
 ### Source observations
 
-- https://api.gateio.ws/api/v4/spot/currency_pairs/ETH_USDT | retrieved 2026-12-06T14:29:29.051943+00:00 | raw SHA-256 5cb00e7bb3477caa18ddb6724f77d4a695389311508d20f9cd00bc712d8c6207
-- https://api.gateio.ws/api/v4/spot/candlesticks?currency_pair=ETH_USDT&interval=1h&limit=1000 | retrieved 2026-12-06T14:29:30.080278+00:00 | raw SHA-256 083e2e03d65d532cac705f857373149d5ceeefb52a56df42a540528fa858c602
+- https://api.gateio.ws/api/v4/spot/currency_pairs/SOL_USDT | retrieved 2026-12-06T15:49:54.266158+00:00 | raw SHA-256 2c4e4610433484120c9d17d40bec9ece62d379877bc9aab56d7e8e62f18b7f45
+- https://api.gateio.ws/api/v4/spot/candlesticks?currency_pair=SOL_USDT&interval=1h&limit=1000 | retrieved 2026-12-06T15:49:55.370398+00:00 | raw SHA-256 ea4029e0cf47529e7a23fc84df065c74228339c522998ae855c1c4c0f5bd6074
 
 Raw candles, project context and screening observations remain in the accompanying JSON reports.
 
-## FIL_USDT | 1h
+## SUI_USDT | 1h
 
 **RESEARCH_ONLY_NOT_APPROVED**
 
 | Item | Recorded evidence |
 |---|---|
-| Last closed candle | 0.4078 USDT |
-| Conditional trigger reference | 0.4179 USDT |
-| Invalidation reference | 0.3902 USDT |
-| Volume / baseline | 1.761x |
+| Last closed candle | 0.5915 USDT |
+| Conditional trigger reference | 0.6006 USDT |
+| Invalidation reference | 0.5447 USDT |
+| Volume / baseline | 1.033x |
 
 Require a fresh close/retest and volume; no entry or fill is inferred. Next closed candle and before acting; withdraw on invalidation or adverse evidence.
 
 Exact Gate Spot pair; independent on-chain identity is not established.
 
 PROJECT FUNDAMENTALS — evidence-labelled, not approval
-Use/value: UNKNOWN [UNKNOWN]
+Use/value: Sui s a Layer 1 blockchain developed by Mysten Labs, a team founded by former lead engineers from Meta’s blockchain research division. It is desi [PROVIDER_REPORTED_UNVERIFIED]
 Token value capture: UNKNOWN
-Supply circ/max: UNKNOWN/UNKNOWN; FDV/cap: UNKNOWN [UNKNOWN].
+Supply circ/max: 4.16B/10B; FDV/cap: 2.404 [PROVIDER_REPORTED_UNVERIFIED].
 Unlocks 30/90/365d, founder vesting, paying users and revenue: UNKNOWN.
-Context retrieved UTC: 2026-12-06T14:30:02.056943+00:00
+Context retrieved UTC: 2026-12-06T15:50:25.191805+00:00
 NEWS: IDENTITY_OR_FEED_UNAVAILABLE (not safety or an entry signal).
 Coverage is limited; absence of a match is not a clean news check.
 
@@ -79,33 +79,33 @@ Coverage is limited; absence of a match is not a clean news check.
 
 ### Source observations
 
-- https://api.gateio.ws/api/v4/spot/currency_pairs/FIL_USDT | retrieved 2026-12-06T14:29:30.967864+00:00 | raw SHA-256 a6ae955b05410479e4f46347fcfeda748f98c448f33290c4e4ce8e939bdbae93
-- https://api.gateio.ws/api/v4/spot/candlesticks?currency_pair=FIL_USDT&interval=1h&limit=1000 | retrieved 2026-12-06T14:29:32.059115+00:00 | raw SHA-256 ef5fec3dbe2d2b74e23970b1eabeee1fb134927e013c4feb66b11212632b9f3e
+- https://api.gateio.ws/api/v4/spot/currency_pairs/SUI_USDT | retrieved 2026-12-06T15:49:56.214131+00:00 | raw SHA-256 282b698208eccd153fec13ec8e6823a4afc128f34b1f30e425c8931bcdffc23c
+- https://api.gateio.ws/api/v4/spot/candlesticks?currency_pair=SUI_USDT&interval=1h&limit=1000 | retrieved 2026-12-06T15:49:57.241029+00:00 | raw SHA-256 793944e65ed6e37830e490ff05cdf5028851217687eec87737640dcf75a8c4e8
 
 Raw candles, project context and screening observations remain in the accompanying JSON reports.
 
-## HBAR_USDT | 1h
+## UNI_USDT | 1h
 
 **RESEARCH_ONLY_NOT_APPROVED**
 
 | Item | Recorded evidence |
 |---|---|
-| Last closed candle | 0.05032 USDT |
-| Conditional trigger reference | 0.05537 USDT |
-| Invalidation reference | 0.04514 USDT |
-| Volume / baseline | 1.225x |
+| Last closed candle | 4.023 USDT |
+| Conditional trigger reference | 4.086 USDT |
+| Invalidation reference | 3.66 USDT |
+| Volume / baseline | 1.072x |
 
 Require a fresh close/retest and volume; no entry or fill is inferred. Next closed candle and before acting; withdraw on invalidation or adverse evidence.
 
 Exact Gate Spot pair; independent on-chain identity is not established.
 
 PROJECT FUNDAMENTALS — evidence-labelled, not approval
-Use/value: UNKNOWN [UNKNOWN]
+Use/value: UNI is the governance token for Uniswap, an Automated Market Marker DEX on the Ethereum blockchain. The UNI token allows token holders to partici [PROVIDER_REPORTED_UNVERIFIED]
 Token value capture: UNKNOWN
-Supply circ/max: UNKNOWN/UNKNOWN; FDV/cap: UNKNOWN [UNKNOWN].
+Supply circ/max: 606.4M/1B; FDV/cap: 1.459 [PROVIDER_REPORTED_UNVERIFIED].
 Unlocks 30/90/365d, founder vesting, paying users and revenue: UNKNOWN.
-Context retrieved UTC: 2026-12-06T14:30:02.056943+00:00
-NEWS: IDENTITY_OR_FEED_UNAVAILABLE (not safety or an entry signal).
+Context retrieved UTC: 2026-12-06T15:50:25.191805+00:00
+NEWS: NO_MATCH_IN_FETCHED_FEEDS (not safety or an entry signal).
 Coverage is limited; absence of a match is not a clean news check.
 
 ### Outstanding evidence
@@ -118,8 +118,8 @@ Coverage is limited; absence of a match is not a clean news check.
 
 ### Source observations
 
-- https://api.gateio.ws/api/v4/spot/currency_pairs/HBAR_USDT | retrieved 2026-12-06T14:29:32.956220+00:00 | raw SHA-256 3866171b2a9e5aa4fad5898d155c7903ca4f1799a1dfab5e0ae88e8bb705aebf
-- https://api.gateio.ws/api/v4/spot/candlesticks?currency_pair=HBAR_USDT&interval=1h&limit=1000 | retrieved 2026-12-06T14:29:34.126740+00:00 | raw SHA-256 7af63dc06735aed800ea450302b684b8d499b46dcb948408c0cb241d2eefd120
+- https://api.gateio.ws/api/v4/spot/currency_pairs/UNI_USDT | retrieved 2026-12-06T15:50:00.121225+00:00 | raw SHA-256 0c9e590aa3941f296914bb8757d1a84230493ec2fcb7d72627187927dbf01a42
+- https://api.gateio.ws/api/v4/spot/candlesticks?currency_pair=UNI_USDT&interval=1h&limit=1000 | retrieved 2026-12-06T15:50:01.220363+00:00 | raw SHA-256 36fc550c7ce9dc43f69baa75c10cb5819d6056cd86a4f473749e4e02783521f1
 
 Raw candles, project context and screening observations remain in the accompanying JSON reports.
 
