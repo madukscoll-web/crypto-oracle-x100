@@ -2,30 +2,30 @@
 
 Research only. No BUY approval, orders or assumed fills.
 
-Observed UTC: 2026-12-06T19:50:45.476167+00:00
+Observed UTC: 2026-12-06T21:08:01.526618+00:00
 
-## TAO_USDT | 1h
+## ALGO_USDT | 1d
 
 **RESEARCH_ONLY_NOT_APPROVED**
 
 | Item | Recorded evidence |
 |---|---|
-| Last closed candle | 155.11 USDT |
-| Conditional trigger reference | 159.9 USDT |
-| Invalidation reference | 141.71 USDT |
-| Volume / baseline | 1.914x |
+| Last closed candle | 0.13109 USDT |
+| Conditional trigger reference | 0.11042 USDT |
+| Invalidation reference | 0.06917 USDT |
+| Volume / baseline | 8.998x |
 
 Require a fresh close/retest and volume; no entry or fill is inferred. Next closed candle and before acting; withdraw on invalidation or adverse evidence.
 
 Exact Gate Spot pair; independent on-chain identity is not established.
 
 PROJECT FUNDAMENTALS — evidence-labelled, not approval
-Use/value: UNKNOWN [UNKNOWN]
+Use/value: Algorand is a scalable, secure, and decentralized digital currency and smart contract platform. Its protocol uses a variation of Proof-of-Stake ( [PROVIDER_REPORTED_UNVERIFIED]
 Token value capture: UNKNOWN
-Supply circ/max: UNKNOWN/UNKNOWN; FDV/cap: UNKNOWN [UNKNOWN].
+Supply circ/max: 9.085B/10B; FDV/cap: 1 [PROVIDER_REPORTED_UNVERIFIED].
 Unlocks 30/90/365d, founder vesting, paying users and revenue: UNKNOWN.
-Context retrieved UTC: 2026-12-06T19:50:37.687838+00:00
-NEWS: IDENTITY_OR_FEED_UNAVAILABLE (not safety or an entry signal).
+Context retrieved UTC: 2026-12-06T21:07:46.378451+00:00
+NEWS: NO_MATCH_IN_FETCHED_FEEDS (not safety or an entry signal).
 Coverage is limited; absence of a match is not a clean news check.
 
 ### Outstanding evidence
@@ -38,8 +38,8 @@ Coverage is limited; absence of a match is not a clean news check.
 
 ### Source observations
 
-- https://api.gateio.ws/api/v4/spot/currency_pairs/TAO_USDT | retrieved 2026-12-06T19:50:21.632776+00:00 | raw SHA-256 f70acfff555974baaa42723c4a6e1d832f6ae80c58c636d19b813801c6f9a1b4
-- https://api.gateio.ws/api/v4/spot/candlesticks?currency_pair=TAO_USDT&interval=1h&limit=1000 | retrieved 2026-12-06T19:50:22.463438+00:00 | raw SHA-256 b379a01450d6dbf749d4bca2318bd7d9c8fe1ee3cda3054d96c5929ea73bc46f
+- https://api.gateio.ws/api/v4/spot/currency_pairs/ALGO_USDT | retrieved 2026-12-06T21:07:39.184448+00:00 | raw SHA-256 805656cfeecd14beb125c19a1a48cf486edf2ce21ea3f7b850eacb6fc210c5e1
+- https://api.gateio.ws/api/v4/spot/candlesticks?currency_pair=ALGO_USDT&interval=1d&limit=1000 | retrieved 2026-12-06T21:07:40.202451+00:00 | raw SHA-256 901d8e7def6d11d3788e29f8c1de538fde7af42351974c0dde47d555740dfd02
 
 Raw candles, project context and screening observations remain in the accompanying JSON reports.
 
