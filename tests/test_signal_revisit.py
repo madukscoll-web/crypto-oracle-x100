@@ -118,6 +118,16 @@ class SummaryTests(unittest.TestCase):
         self.assertIn("INSUFFICIENT SAMPLE", summary["conclusion"])
         self.assertEqual(summary["horizons"]["24"]["measured"]["n"], 5)
 
+    def test_each_horizon_is_judged_on_its_own_sample(self):
+        h = self.history_with_outcomes(30, 1.1)  # 30 outcomes at 24h
+        for i in range(100, 105):                # only 5 at 168h
+            h["base:0x%040x" % i] = [{"at": iso(174), "price_usd": 1.0, "token_address": TOKEN},
+                                     {"at": iso(5.9), "price_usd": 1.1, "token_address": TOKEN}]
+        rows = sr.performance_summary(h, state(), NOW)["horizons"]
+        self.assertEqual((rows["24"]["measured"]["n"], rows["168"]["measured"]["n"]), (30, 5))
+        self.assertIn("Sample large enough", rows["24"]["conclusion"])
+        self.assertIn("INSUFFICIENT SAMPLE", rows["168"]["conclusion"])
+
     def test_assumed_cost_is_labelled_and_applied(self):
         summary = sr.performance_summary(self.history_with_outcomes(3, 1.1), state(), NOW)
         row = summary["horizons"]["24"]

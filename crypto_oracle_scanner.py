@@ -1403,7 +1403,7 @@ def main():
         for hours, row in performance["horizons"].items():
             if row["measured"]:
                 print(f"Paper {hours}h measured n={row['measured']['n']} median={row['measured']['median_percent']:+.2f}% "
-                      f"net-of-assumed-cost median={row['net_of_assumed_cost']['median_percent']:+.2f}%; {performance['conclusion']}", flush=True)
+                      f"net-of-assumed-cost median={row['net_of_assumed_cost']['median_percent']:+.2f}%; {row['conclusion']}", flush=True)
     except (OSError, ValueError, TypeError, KeyError) as exc:
         warnings.append("Signal revisit unavailable: " + type(exc).__name__)
     pattern_report = {"status": "UNAVAILABLE"}

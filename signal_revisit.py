@@ -188,6 +188,12 @@ def _quantiles(values):
             "positive": sum(v > 0 for v in values)}
 
 
+def _conclusion(samples):
+    if samples < MIN_SAMPLE_FOR_CONCLUSION:
+        return "INSUFFICIENT SAMPLE: no profitability conclusion is supported"
+    return "Sample large enough to inspect, but selection bias and indicative prices remain"
+
+
 def performance_summary(history, state, now, *, cost_percent=ASSUMED_ROUND_TRIP_COST_PERCENT):
     """Measured outcomes by horizon with a conservative no-exit variant."""
     horizons = {}
@@ -215,6 +221,7 @@ def performance_summary(history, state, now, *, cost_percent=ASSUMED_ROUND_TRIP_
             entry["net_of_assumed_cost"] = _quantiles([v - cost_percent for v in measured])
         if conservative:
             entry["conservative"] = _quantiles(conservative)
+        entry["conclusion"] = _conclusion(len(measured))
         horizons[str(hours)] = entry
     largest = max((h["measured"]["n"] for h in horizons.values() if h["measured"]), default=0)
     statuses = [info.get("status") for info in state["pools"].values()]
@@ -225,9 +232,7 @@ def performance_summary(history, state, now, *, cost_percent=ASSUMED_ROUND_TRIP_
         "unrealizable": statuses.count("UNREALIZABLE"),
         "assumed_round_trip_cost_percent": cost_percent,
         "cost_is_assumption": True,
-        "conclusion": ("INSUFFICIENT SAMPLE: no profitability conclusion is supported"
-                       if largest < MIN_SAMPLE_FOR_CONCLUSION else
-                       "Sample large enough to inspect, but selection bias and indicative prices remain"),
+        "conclusion": _conclusion(largest),
         "minimum_sample": MIN_SAMPLE_FOR_CONCLUSION,
         "limitation": "Indicative pool prices at sampled times; no measured slippage, fees or depth. Not a trading recommendation.",
     }

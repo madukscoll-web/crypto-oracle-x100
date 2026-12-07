@@ -29,7 +29,7 @@ Telegram chat. Nothing here is investment advice, and **profitability is NOT EST
    CRITICAL SYSTEM FAILURE (only when the core scan did not succeed).
 
 ## Test before every PR
-`python -m unittest discover -s tests` (1119 tests on this branch; CI runs `test` and
+`python -m unittest discover -s tests` (1120 tests on this branch; CI runs `test` and
 `regression`). New behaviour needs tests, including failure and abuse cases; check a test
 can fail by temporarily breaking the code it guards.
 
@@ -55,7 +55,7 @@ can fail by temporarily breaking the code it guards.
   Gate venue history is informational and can only withhold an alert.
 - `signal_tracker.py`, `signal_revisit.py`, `forward_ledger.py`: paper outcome tracking.
   `signal_history.json` is append-only (guard in `workflow_state.py`). Summaries refuse a
-  conclusion below 30 samples; the 3% round-trip cost is an assumption, not measured.
+  conclusion below 30 samples (judged separately for each horizon); the 3% round-trip cost is an assumption, not measured.
 - `pattern_lab.py` + state `pattern_dataset.json`: records features of EVERY candidate at first sight, re-prices
   at 24/72/168h (net of assumed 3% cost, unexitable = -100%), and `study()` reports a feature pattern only if it
   holds on a time-ordered held-out split with a CI and multiple-comparison correction; below 200 measured
