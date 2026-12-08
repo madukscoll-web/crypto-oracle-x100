@@ -29,7 +29,7 @@ Telegram chat. Nothing here is investment advice, and **profitability is NOT EST
    CRITICAL SYSTEM FAILURE (only when the core scan did not succeed).
 
 ## Test before every PR
-`python -m unittest discover -s tests` (1119 tests on this branch; CI runs `test` and
+`python -m unittest discover -s tests` (1124 tests on this branch; CI runs `test` and
 `regression`). New behaviour needs tests, including failure and abuse cases; check a test
 can fail by temporarily breaking the code it guards.
 
@@ -92,8 +92,13 @@ signals again (`priced: 1`). GeckoTerminal free quota is the main constraint.
 GitHub's scheduler also skips many cron runs (one scheduled scan in about six hours was
 observed), which is outside this repo's control.
 
+## Scan findings 2026-12-08
+Run 48097307238: 67 candidates, 0 alerts, no errors. `Pattern study (24h)`: 391 outcomes measured (minimum 200), and no
+feature separated winners from losers on unseen later pools. Full scans ran every 80 minutes, not hourly, because the
+cadence guard counted 55 minutes from scan completion; it now counts from the successful scan's start.
+
 ## Next steps, in order
-1. Check the next scans: look for `Pattern study` lines (outcomes measured/200) and `owner_control` in the Filter audit.
+1. Check the next scans: full scans about hourly (`Scan gap:`) and `owner_control` in the Filter audit.
 2. Extend Token-2022 or owner_control policy only after review.
 3. Done in the open PR: on-chain owner and proxy reads for tokens GoPlus has not seen.
 4. Price refreshes now go to DexScreener first (`dexscreener_prices.py`, used by `signal_revisit` and

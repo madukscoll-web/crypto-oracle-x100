@@ -49,6 +49,37 @@ class CadenceWorkflowFailureTests(unittest.TestCase):
         self.assertIn('cadence_refresh=${{ steps.cadence_refresh.outcome }}',notification)
 
 
+class HourlyFromScanStartTests(unittest.TestCase):
+    """A scan takes about 11 minutes; the hour is counted from its start."""
+    def setUp(self):
+        self.now = dt.datetime(2026, 12, 8, 12, tzinfo=dt.timezone.utc)
+
+    def state(self, started, finished, attempt_run='1', success_run='1'):
+        stamp = lambda m: (self.now - dt.timedelta(minutes=m)).isoformat()
+        return {'last_attempt_at': stamp(started), 'last_attempt_run_id': attempt_run,
+                'last_core_success_at': stamp(finished), 'last_core_success_run_id': success_run}
+
+    def decide(self, state):
+        return decide('workflow_dispatch', state, self.now, trigger='external')[0]
+
+    def test_sixty_minute_tick_runs(self):
+        self.assertTrue(self.decide(self.state(59, 48)))
+
+    def test_forty_minute_tick_is_still_throttled(self):
+        self.assertFalse(self.decide(self.state(39, 28)))
+
+    def test_unrelated_attempt_does_not_stand_in_for_the_success(self):
+        self.assertFalse(self.decide(self.state(59, 48, attempt_run='2')))
+
+    def test_missing_run_ids_keep_completion_time(self):
+        self.assertFalse(self.decide(self.state(59, 48, None, None)))
+
+    def test_missing_or_invalid_success_is_not_faked_by_the_attempt(self):
+        state = self.state(30, 28)
+        state['last_core_success_at'] = 'bad'
+        self.assertTrue(self.decide(state))
+
+
 class ExternalTriggerTests(unittest.TestCase):
     """An outside timer dispatches main.yml with trigger=external; it must be throttled."""
     def setUp(self):

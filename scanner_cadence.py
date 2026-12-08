@@ -37,8 +37,14 @@ def decide(event, state, now, trusted=False, trigger=None):
         success = age(state.get('last_core_success_at'), now)
         if attempt is not None and attempt < 1200:
             return False, 'recent scan attempt; scheduled retry throttled'
+        # Count the hour from when a successful scan STARTED. Counting from completion
+        # (scans take ~11 minutes) skipped the 60-minute timer tick, giving 80 minutes.
+        run_id = state.get('last_core_success_run_id')
+        if (success is not None and attempt is not None and run_id and
+                state.get('last_attempt_run_id') == run_id):
+            success = max(attempt, success)
         if success is not None and success < 3300:
-            return False, 'core scan completed within 55 minutes'
+            return False, 'successful core scan within 55 minutes'
         return True, 'scheduled scan due or heartbeat unavailable'
     if event != 'workflow_run':
         return True, 'push-triggered scan'
