@@ -2,29 +2,29 @@
 
 Research only. No BUY approval, orders or assumed fills.
 
-Observed UTC: 2026-12-08T11:55:37.483845+00:00
+Observed UTC: 2026-12-08T13:15:33.849930+00:00
 
-## ALGO_USDT | 1d
+## BCH_USDT | 4h
 
 **RESEARCH_ONLY_NOT_APPROVED**
 
 | Item | Recorded evidence |
 |---|---|
-| Last closed candle | 0.11103 USDT |
-| Conditional trigger reference | 0.14 USDT |
-| Invalidation reference | 0.06917 USDT |
-| Volume / baseline | 4.107x |
+| Last closed candle | 190.42 USDT |
+| Conditional trigger reference | 190.48 USDT |
+| Invalidation reference | 148.93 USDT |
+| Volume / baseline | 1.353x |
 
 Require a fresh close/retest and volume; no entry or fill is inferred. Next closed candle and before acting; withdraw on invalidation or adverse evidence.
 
 Exact Gate Spot pair; independent on-chain identity is not established.
 
 PROJECT FUNDAMENTALS — evidence-labelled, not approval
-Use/value: Algorand is a scalable, secure, and decentralized digital currency and smart contract platform. Its protocol uses a variation of Proof-of-Stake ( [PROVIDER_REPORTED_UNVERIFIED]
+Use/value: Bitcoin Cash is a hard fork of Bitcoin with a protocol upgrade to fix on-chain capacity. Bitcoin Cash intends to be a Bitcoin without Segregated  [PROVIDER_REPORTED_UNVERIFIED]
 Token value capture: UNKNOWN
-Supply circ/max: 9.086B/10B; FDV/cap: 1 [PROVIDER_REPORTED_UNVERIFIED].
+Supply circ/max: 20.13M/21M; FDV/cap: 1 [CONFLICTING].
 Unlocks 30/90/365d, founder vesting, paying users and revenue: UNKNOWN.
-Context retrieved UTC: 2026-12-08T11:55:21.850810+00:00
+Context retrieved UTC: 2026-12-08T13:15:16.625180+00:00
 NEWS: NO_MATCH_IN_FETCHED_FEEDS (not safety or an entry signal).
 Coverage is limited; absence of a match is not a clean news check.
 
@@ -38,8 +38,8 @@ Coverage is limited; absence of a match is not a clean news check.
 
 ### Source observations
 
-- https://api.gateio.ws/api/v4/spot/currency_pairs/ALGO_USDT | retrieved 2026-12-08T11:55:15.908649+00:00 | raw SHA-256 805656cfeecd14beb125c19a1a48cf486edf2ce21ea3f7b850eacb6fc210c5e1
-- https://api.gateio.ws/api/v4/spot/candlesticks?currency_pair=ALGO_USDT&interval=1d&limit=1000 | retrieved 2026-12-08T11:55:16.757478+00:00 | raw SHA-256 00a7e986f65c72b664be94800c7e173e18f462dce42aad1e703a0ff9aba953d1
+- https://api.gateio.ws/api/v4/spot/currency_pairs/BCH_USDT | retrieved 2026-12-08T13:14:54.214458+00:00 | raw SHA-256 de366e9ec260461c31d08edc61317edbbdebb26e870c54619bec96cf68623e08
+- https://api.gateio.ws/api/v4/spot/candlesticks?currency_pair=BCH_USDT&interval=4h&limit=1000 | retrieved 2026-12-08T13:14:55.223927+00:00 | raw SHA-256 094bd548a8b10746d5f086cc6b318c1e631559651c8a81f9a3c4048008cf081a
 
 Raw candles, project context and screening observations remain in the accompanying JSON reports.
 
