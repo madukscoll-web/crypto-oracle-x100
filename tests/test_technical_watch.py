@@ -4,6 +4,7 @@ import json
 import pathlib
 import tempfile
 import unittest
+from unittest import mock
 from urllib.parse import urlsplit, parse_qs
 
 from altcoin_reversal_cli import run
@@ -255,6 +256,33 @@ class ConciseResearchMessageTests(unittest.TestCase):
         self.assertIn('supply/unlocks',text)
         self.assertNotIn('Dev commits/4w: UNKNOWN',text)
         self.assertLess(len(text),2800)
+
+
+class NoPaperPlanTests(unittest.TestCase):
+    """strategy_lab.plan returns None for e.g. a too-wide stop or short history."""
+
+    def send(self, interval='1d', **kwargs):
+        report, fetch = fixture(**kwargs)
+        report['results'][0]['interval'] = interval
+        sent = []
+        with mock.patch('strategy_lab.plan', return_value=None) as planner:
+            _, summary = alerts.deliver(report, state(), fetch, lambda t: sent.append(t) or True,
+                                        lambda _: None, now=lambda: NOW, negatives=set())
+        return summary, sent, planner
+
+    def test_screened_watch_is_delivered_without_a_plan_section(self):
+        summary, sent, planner = self.send()
+        planner.assert_called_once()
+        self.assertEqual((summary['delivered'], summary['suppressed']), (1, {}))
+        self.assertIn('NOT A BUY SIGNAL', sent[0])
+        self.assertIn('PROJECT FUNDAMENTALS', sent[0])
+        self.assertNotIn('PAPER RESEARCH PLAN', sent[0])
+        self.assertNotIn('EXPERIMENTAL PAPER PLAN', sent[0])
+
+    def test_missing_plan_does_not_bypass_screening(self):
+        summary, sent, _ = self.send(thin=True)
+        self.assertEqual((summary['delivered'], sent), (0, []))
+        self.assertIn('Insufficient displayed depth or excessive spread', summary['suppressed'])
 
 
 class RetainedGateAdverseTests(unittest.TestCase):

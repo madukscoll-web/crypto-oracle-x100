@@ -29,7 +29,7 @@ Telegram chat. Nothing here is investment advice, and **profitability is NOT EST
    CRITICAL SYSTEM FAILURE (only when the core scan did not succeed).
 
 ## Test before every PR
-`python -m unittest discover -s tests` (1119 tests on this branch; CI runs `test` and
+`python -m unittest discover -s tests` (1121 tests on this branch; CI runs `test` and
 `regression`). New behaviour needs tests, including failure and abuse cases; check a test
 can fail by temporarily breaking the code it guards.
 
@@ -83,6 +83,11 @@ Health report shows `Scan gap:` (hours between the previous completed scan and t
 Open: ATL missing-data PR (on-chain facts, Gate hourly low-day candles, "Checked / Needs a human / Not verified yet" message sections). The 4 items needing a human stay human: first-trade provenance, migration/split inventory, independent full history, circulating-supply vesting. Older open PRs #101, #100, #80, #58, #50, #48,
 #46, #45, #4 are the owner's; #101/#100 look superseded. Do not close or merge them
 without asking.
+
+## Latest scan check (2026-12-08, run 47981008279)
+64 candidates, 0 alerts, no identity failures. Pattern study: 387 outcomes (past the 200 minimum), no feature
+separated winners from losers on later pools. A 1d/1w reversal watch with no paper plan used to be dropped with
+`suppressed: {"TypeError": 1}`; the message now omits the plan section instead.
 
 ## What scans showed (run 43126411214, after #107-#109)
 58 candidates, 10 assessed, 0 alerts. Reasons: 5 flagged high-risk by GoPlus (correct
