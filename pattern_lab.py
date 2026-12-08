@@ -120,7 +120,11 @@ def _pending(row, age):
 
 
 def due(dataset, now):
-    """Rows needing a price: those that have reached a horizon not yet measured."""
+    """Rows needing a price: those that have reached a horizon not yet measured.
+
+    Least recently asked first, then the window closing soonest. A row that cannot be
+    measured (identity mismatch, no price) must not hold a batch slot on every run.
+    """
     queue = []
     for key, row in dataset["rows"].items():
         try:
@@ -133,8 +137,9 @@ def due(dataset, now):
         pending = _pending(row, age)
         if not pending or (now - last).total_seconds() / 60 < MIN_GAP_MINUTES:
             continue
-        queue.append((age - min(pending), key))
-    return [key for _, key in sorted(queue, reverse=True)]
+        asked = row.get("attempted_at") or (row["obs"][-1]["at"] if row["obs"] else "")
+        queue.append((asked, min(pending) * WINDOW_FACTOR - age, key))
+    return [key for _, _, key in sorted(queue)]
 
 
 def reprice(dataset, fetch, now, *, max_batches=MAX_BATCHES_PER_RUN):
@@ -173,6 +178,7 @@ def reprice(dataset, fetch, now, *, max_batches=MAX_BATCHES_PER_RUN):
         for key in batch:
             report["attempted"] += 1
             row = dataset["rows"][key]
+            row["attempted_at"] = stamp
             address = key.split(":", 1)[1]
             pool = returned.get(address if network == "solana" else address.lower())
             age = (now - _utc(row["t0"])).total_seconds() / 3600

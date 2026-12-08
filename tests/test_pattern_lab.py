@@ -32,6 +32,44 @@ def synthetic(count, win_if, seed=1):
     return data
 
 
+class RepriceQueueTests(unittest.TestCase):
+    """Unmeasurable or long-window rows must not starve the other networks."""
+
+    def rows(self, *specs):
+        data = {'version': 1, 'rows': {}}
+        for key, hours in specs:
+            lab.capture(data, item(key), NOW - dt.timedelta(hours=hours))
+        return data
+
+    def asked(self, data, now, pools=lambda network: []):
+        seen = []
+
+        def fetch(url):
+            network = url.split('/networks/')[1].split('/')[0]
+            seen.append(network)
+            return {'data': pools(network)}
+
+        lab.reprice(data, fetch, now)
+        return seen
+
+    def test_identity_mismatch_rows_do_not_block_other_networks(self):
+        data = self.rows(('eth:0x1', 200), ('avax:0x2', 90), ('base:0x3', 25))
+
+        def wrong_token(network):
+            address = {'eth': '0x1', 'avax': '0x2', 'base': '0x3'}[network]
+            return [{'attributes': {'address': address, 'base_token_price_usd': '1', 'reserve_in_usd': '9000'},
+                     'relationships': {'base_token': {'data': {'id': network + '_0x' + 'cd' * 20}}}}]
+
+        first = self.asked(data, NOW, wrong_token)
+        second = self.asked(data, NOW + dt.timedelta(hours=1), wrong_token)
+        self.assertEqual({'eth', 'avax', 'base'}, set(first + second))
+        self.assertEqual('IDENTITY_MISMATCH', data['rows']['eth:0x1']['status'])
+
+    def test_window_closing_soonest_is_asked_first(self):
+        data = self.rows(('eth:0x1', 90), ('bsc:0x2', 90), ('base:0x3', 35))
+        self.assertEqual('base:0x3', lab.due(data, NOW)[0])
+
+
 class CaptureTests(unittest.TestCase):
     def test_first_sight_only_and_never_rewritten(self):
         data = {'version': 1, 'rows': {}}
