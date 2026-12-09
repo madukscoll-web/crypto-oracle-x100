@@ -2,29 +2,29 @@
 
 Research only. No BUY approval, orders or assumed fills.
 
-Observed UTC: 2026-12-09T18:39:32.658137+00:00
+Observed UTC: 2026-12-09T19:59:57.466471+00:00
 
-## ALGO_USDT | 1d
+## FIL_USDT | 4h
 
 **RESEARCH_ONLY_NOT_APPROVED**
 
 | Item | Recorded evidence |
 |---|---|
-| Last closed candle | 0.09743 USDT |
-| Conditional trigger reference | 0.14 USDT |
-| Invalidation reference | 0.06917 USDT |
-| Volume / baseline | 2.881x |
+| Last closed candle | 0.4112 USDT |
+| Conditional trigger reference | 0.4259 USDT |
+| Invalidation reference | 0.3848 USDT |
+| Volume / baseline | 2.181x |
 
 Require a fresh close/retest and volume; no entry or fill is inferred. Next closed candle and before acting; withdraw on invalidation or adverse evidence.
 
 Exact Gate Spot pair; independent on-chain identity is not established.
 
 PROJECT FUNDAMENTALS — evidence-labelled, not approval
-Use/value: Algorand is a scalable, secure, and decentralized digital currency and smart contract platform. Its protocol uses a variation of Proof-of-Stake ( [PROVIDER_REPORTED_UNVERIFIED]
+Use/value: The Filecoin network achieves staggering economies of scale by allowing anyone worldwide to participate as storage providers. It also makes stora [PROVIDER_REPORTED_UNVERIFIED]
 Token value capture: UNKNOWN
-Supply circ/max: 9.086B/10B; FDV/cap: 1 [PROVIDER_REPORTED_UNVERIFIED].
+Supply circ/max: 855.8M/UNKNOWN; FDV/cap: 2.287 [PROVIDER_REPORTED_UNVERIFIED].
 Unlocks 30/90/365d, founder vesting, paying users and revenue: UNKNOWN.
-Context retrieved UTC: 2026-12-09T18:39:17.004597+00:00
+Context retrieved UTC: 2026-12-09T19:59:41.693922+00:00
 NEWS: NO_MATCH_IN_FETCHED_FEEDS (not safety or an entry signal).
 Coverage is limited; absence of a match is not a clean news check.
 
@@ -38,33 +38,33 @@ Coverage is limited; absence of a match is not a clean news check.
 
 ### Source observations
 
-- https://api.gateio.ws/api/v4/spot/currency_pairs/ALGO_USDT | retrieved 2026-12-09T18:39:03.178261+00:00 | raw SHA-256 805656cfeecd14beb125c19a1a48cf486edf2ce21ea3f7b850eacb6fc210c5e1
-- https://api.gateio.ws/api/v4/spot/candlesticks?currency_pair=ALGO_USDT&interval=1d&limit=1000 | retrieved 2026-12-09T18:39:04.242504+00:00 | raw SHA-256 f290087e088150a9c6a4d0a688be547f16bd0917c5cbd0bebb1591e560c76cd1
+- https://api.gateio.ws/api/v4/spot/currency_pairs/FIL_USDT | retrieved 2026-12-09T19:59:18.364500+00:00 | raw SHA-256 a6ae955b05410479e4f46347fcfeda748f98c448f33290c4e4ce8e939bdbae93
+- https://api.gateio.ws/api/v4/spot/candlesticks?currency_pair=FIL_USDT&interval=4h&limit=1000 | retrieved 2026-12-09T19:59:19.376483+00:00 | raw SHA-256 c8605999f6a4eb405f3f117b9f312f31f4e5ed33d6a67f90324489d0b0efbc5f
 
 Raw candles, project context and screening observations remain in the accompanying JSON reports.
 
-## AVAX_USDT | 4h
+## ONDO_USDT | 4h
 
-**RESEARCH_ONLY_NOT_APPROVED**
+**WITHHELD_ADVERSE_FINDING**
 
 | Item | Recorded evidence |
 |---|---|
-| Last closed candle | 5.9 USDT |
-| Conditional trigger reference | 5.852 USDT |
-| Invalidation reference | 5.398 USDT |
-| Volume / baseline | 2.961x |
+| Last closed candle | 0.2357 USDT |
+| Conditional trigger reference | 0.2387 USDT |
+| Invalidation reference | 0.2204 USDT |
+| Volume / baseline | 2.851x |
 
 Require a fresh close/retest and volume; no entry or fill is inferred. Next closed candle and before acting; withdraw on invalidation or adverse evidence.
 
 Exact Gate Spot pair; independent on-chain identity is not established.
 
 PROJECT FUNDAMENTALS — evidence-labelled, not approval
-Use/value: Avalanche network utility: AVAX pays Primary Network fees and secures staking. [PRIMARY_DOCUMENTATION_REVIEWED_NOT_CORROBORATED]
-Token value capture: Primary Network fees are burned; staking rewards mint AVAX. Burning alone does not guarantee falling supply or price appreciation.
-Supply circ/max: 447M/720M; FDV/cap: 1.056 [PROVIDER_REPORTED_UNVERIFIED].
+Use/value: The Ondo Foundation was founded in 2022 as an independently governed and nonprofit Cayman Islands Foundation Company with no beneficial owners. T [PROVIDER_REPORTED_UNVERIFIED]
+Token value capture: UNKNOWN
+Supply circ/max: 4.869B/10B; FDV/cap: 2.054 [PROVIDER_REPORTED_UNVERIFIED].
 Unlocks 30/90/365d, founder vesting, paying users and revenue: UNKNOWN.
-Context retrieved UTC: 2026-12-09T18:39:17.004597+00:00
-NEWS: NO_MATCH_IN_FETCHED_FEEDS (not safety or an entry signal).
+Context retrieved UTC: 2026-12-09T19:59:41.693922+00:00
+NEWS: IDENTITY_OR_FEED_UNAVAILABLE (not safety or an entry signal).
 Coverage is limited; absence of a match is not a clean news check.
 
 ### Outstanding evidence
@@ -77,33 +77,33 @@ Coverage is limited; absence of a match is not a clean news check.
 
 ### Source observations
 
-- https://api.gateio.ws/api/v4/spot/currency_pairs/AVAX_USDT | retrieved 2026-12-09T18:38:56.605865+00:00 | raw SHA-256 5c0c509f7de488b7d98edd2809d91f227789cb4e24bc83f36dbad97d0412e403
-- https://api.gateio.ws/api/v4/spot/candlesticks?currency_pair=AVAX_USDT&interval=4h&limit=1000 | retrieved 2026-12-09T18:38:57.655560+00:00 | raw SHA-256 564c13f9cbee24a10addc5090832ed0212f2a486c6673b5f1e56eb97674bc9c2
+- https://api.gateio.ws/api/v4/spot/currency_pairs/ONDO_USDT | retrieved 2026-12-09T19:59:23.816878+00:00 | raw SHA-256 d22c31d74a65085d80a6603e3e79cf4c36f5424ea505f7cc790828edeeff3f79
+- https://api.gateio.ws/api/v4/spot/candlesticks?currency_pair=ONDO_USDT&interval=4h&limit=1000 | retrieved 2026-12-09T19:59:24.845379+00:00 | raw SHA-256 5abda9b3961e71a8c32f537189eae52c81747b058a56e0cfec8f8aaeab75919c
 
 Raw candles, project context and screening observations remain in the accompanying JSON reports.
 
-## BCH_USDT | 4h
+## SOL_USDT | 4h
 
 **RESEARCH_ONLY_NOT_APPROVED**
 
 | Item | Recorded evidence |
 |---|---|
-| Last closed candle | 190.23 USDT |
-| Conditional trigger reference | 193.68 USDT |
-| Invalidation reference | 162.22 USDT |
-| Volume / baseline | 1.763x |
+| Last closed candle | 62.83 USDT |
+| Conditional trigger reference | 62.98 USDT |
+| Invalidation reference | 58.36 USDT |
+| Volume / baseline | 1.526x |
 
 Require a fresh close/retest and volume; no entry or fill is inferred. Next closed candle and before acting; withdraw on invalidation or adverse evidence.
 
 Exact Gate Spot pair; independent on-chain identity is not established.
 
 PROJECT FUNDAMENTALS — evidence-labelled, not approval
-Use/value: Bitcoin Cash is a hard fork of Bitcoin with a protocol upgrade to fix on-chain capacity. Bitcoin Cash intends to be a Bitcoin without Segregated  [PROVIDER_REPORTED_UNVERIFIED]
+Use/value: UNKNOWN [UNKNOWN]
 Token value capture: UNKNOWN
-Supply circ/max: 20.13M/21M; FDV/cap: 1 [PROVIDER_REPORTED_UNVERIFIED].
+Supply circ/max: UNKNOWN/UNKNOWN; FDV/cap: UNKNOWN [UNKNOWN].
 Unlocks 30/90/365d, founder vesting, paying users and revenue: UNKNOWN.
-Context retrieved UTC: 2026-12-09T18:39:17.004597+00:00
-NEWS: NO_MATCH_IN_FETCHED_FEEDS (not safety or an entry signal).
+Context retrieved UTC: 2026-12-09T19:59:41.693922+00:00
+NEWS: IDENTITY_OR_FEED_UNAVAILABLE (not safety or an entry signal).
 Coverage is limited; absence of a match is not a clean news check.
 
 ### Outstanding evidence
@@ -116,8 +116,8 @@ Coverage is limited; absence of a match is not a clean news check.
 
 ### Source observations
 
-- https://api.gateio.ws/api/v4/spot/currency_pairs/BCH_USDT | retrieved 2026-12-09T18:38:57.824556+00:00 | raw SHA-256 de366e9ec260461c31d08edc61317edbbdebb26e870c54619bec96cf68623e08
-- https://api.gateio.ws/api/v4/spot/candlesticks?currency_pair=BCH_USDT&interval=4h&limit=1000 | retrieved 2026-12-09T18:38:58.856126+00:00 | raw SHA-256 2a73bc44eee9e1c9be6c678c73c805da60136f061d4a852b94dd0e79955f0a20
+- https://api.gateio.ws/api/v4/spot/currency_pairs/SOL_USDT | retrieved 2026-12-09T19:59:25.170079+00:00 | raw SHA-256 2c4e4610433484120c9d17d40bec9ece62d379877bc9aab56d7e8e62f18b7f45
+- https://api.gateio.ws/api/v4/spot/candlesticks?currency_pair=SOL_USDT&interval=4h&limit=1000 | retrieved 2026-12-09T19:59:26.202279+00:00 | raw SHA-256 ade526406cdb6c5c9709003143ae0daef8207bc60fa6f289c78ad70178f87eac
 
 Raw candles, project context and screening observations remain in the accompanying JSON reports.
 
