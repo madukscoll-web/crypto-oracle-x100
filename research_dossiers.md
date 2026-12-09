@@ -2,68 +2,29 @@
 
 Research only. No BUY approval, orders or assumed fills.
 
-Observed UTC: 2026-12-09T17:18:47.216191+00:00
+Observed UTC: 2026-12-09T18:39:32.658137+00:00
 
-## AAVE_USDT | 4h
-
-**WITHHELD_ADVERSE_FINDING**
-
-| Item | Recorded evidence |
-|---|---|
-| Last closed candle | 92.61 USDT |
-| Conditional trigger reference | 94.49 USDT |
-| Invalidation reference | 77.18 USDT |
-| Volume / baseline | 1.236x |
-
-Require a fresh close/retest and volume; no entry or fill is inferred. Next closed candle and before acting; withdraw on invalidation or adverse evidence.
-
-Exact Gate Spot pair; independent on-chain identity is not established.
-
-PROJECT FUNDAMENTALS — evidence-labelled, not approval
-Use/value: Aave is a decentralized money market protocol where users can lend and borrow cryptocurrency across 20 different assets as collateral. The protoc [PROVIDER_REPORTED_UNVERIFIED]
-Token value capture: UNKNOWN
-Supply circ/max: 15.45M/16M; FDV/cap: 1.036 [PROVIDER_REPORTED_UNVERIFIED].
-Unlocks 30/90/365d, founder vesting, paying users and revenue: UNKNOWN.
-Context retrieved UTC: 2026-12-09T17:18:28.422514+00:00
-NEWS: IDENTITY_OR_FEED_UNAVAILABLE (not safety or an entry signal).
-Coverage is limited; absence of a match is not a clean news check.
-
-### Outstanding evidence
-
-- Independent security/authority and sellability review
-- Adjusted beneficial ownership and pool controls where applicable
-- Primary/independent circulating supply and unlock evidence
-- Fresh order-specific fees, slippage and funded execution evidence
-- Strategy calibration; no validated profitability or success probability
-
-### Source observations
-
-- https://api.gateio.ws/api/v4/spot/currency_pairs/AAVE_USDT | retrieved 2026-12-09T17:18:12.163680+00:00 | raw SHA-256 5f5a51242f6a08033968c793ff6134a65873d8e5bc4ef3218bda76260fee2043
-- https://api.gateio.ws/api/v4/spot/candlesticks?currency_pair=AAVE_USDT&interval=4h&limit=1000 | retrieved 2026-12-09T17:18:13.065042+00:00 | raw SHA-256 4689f6dd16726efac859da7fdd959242b8056e57af4e02aa99777254c2d63f07
-
-Raw candles, project context and screening observations remain in the accompanying JSON reports.
-
-## ADA_USDT | 4h
+## ALGO_USDT | 1d
 
 **RESEARCH_ONLY_NOT_APPROVED**
 
 | Item | Recorded evidence |
 |---|---|
-| Last closed candle | 0.13202 USDT |
-| Conditional trigger reference | 0.13245 USDT |
-| Invalidation reference | 0.12103 USDT |
-| Volume / baseline | 1.737x |
+| Last closed candle | 0.09743 USDT |
+| Conditional trigger reference | 0.14 USDT |
+| Invalidation reference | 0.06917 USDT |
+| Volume / baseline | 2.881x |
 
 Require a fresh close/retest and volume; no entry or fill is inferred. Next closed candle and before acting; withdraw on invalidation or adverse evidence.
 
 Exact Gate Spot pair; independent on-chain identity is not established.
 
 PROJECT FUNDAMENTALS — evidence-labelled, not approval
-Use/value: Cardano is a blockchain platform built on academic research that enables smart contracts and decentralized applications while using significantly [PROVIDER_REPORTED_UNVERIFIED]
+Use/value: Algorand is a scalable, secure, and decentralized digital currency and smart contract platform. Its protocol uses a variation of Proof-of-Stake ( [PROVIDER_REPORTED_UNVERIFIED]
 Token value capture: UNKNOWN
-Supply circ/max: 37.6B/45B; FDV/cap: 1.197 [PROVIDER_REPORTED_UNVERIFIED].
+Supply circ/max: 9.086B/10B; FDV/cap: 1 [PROVIDER_REPORTED_UNVERIFIED].
 Unlocks 30/90/365d, founder vesting, paying users and revenue: UNKNOWN.
-Context retrieved UTC: 2026-12-09T17:18:28.422514+00:00
+Context retrieved UTC: 2026-12-09T18:39:17.004597+00:00
 NEWS: NO_MATCH_IN_FETCHED_FEEDS (not safety or an entry signal).
 Coverage is limited; absence of a match is not a clean news check.
 
@@ -77,32 +38,32 @@ Coverage is limited; absence of a match is not a clean news check.
 
 ### Source observations
 
-- https://api.gateio.ws/api/v4/spot/currency_pairs/ADA_USDT | retrieved 2026-12-09T17:18:13.373769+00:00 | raw SHA-256 aa620dc41b794a7a6a4541e8a583da94fb0c3bd0ec5634c6bad67cd3feb9e967
-- https://api.gateio.ws/api/v4/spot/candlesticks?currency_pair=ADA_USDT&interval=4h&limit=1000 | retrieved 2026-12-09T17:18:14.239076+00:00 | raw SHA-256 76395606b0fd8e62d380e847d5612e7d2a38f5715dfa0a8d2052d18468a437ca
+- https://api.gateio.ws/api/v4/spot/currency_pairs/ALGO_USDT | retrieved 2026-12-09T18:39:03.178261+00:00 | raw SHA-256 805656cfeecd14beb125c19a1a48cf486edf2ce21ea3f7b850eacb6fc210c5e1
+- https://api.gateio.ws/api/v4/spot/candlesticks?currency_pair=ALGO_USDT&interval=1d&limit=1000 | retrieved 2026-12-09T18:39:04.242504+00:00 | raw SHA-256 f290087e088150a9c6a4d0a688be547f16bd0917c5cbd0bebb1591e560c76cd1
 
 Raw candles, project context and screening observations remain in the accompanying JSON reports.
 
-## TAO_USDT | 4h
+## AVAX_USDT | 4h
 
 **RESEARCH_ONLY_NOT_APPROVED**
 
 | Item | Recorded evidence |
 |---|---|
-| Last closed candle | 153.7 USDT |
-| Conditional trigger reference | 161.18 USDT |
-| Invalidation reference | 145.99 USDT |
-| Volume / baseline | 1.399x |
+| Last closed candle | 5.9 USDT |
+| Conditional trigger reference | 5.852 USDT |
+| Invalidation reference | 5.398 USDT |
+| Volume / baseline | 2.961x |
 
 Require a fresh close/retest and volume; no entry or fill is inferred. Next closed candle and before acting; withdraw on invalidation or adverse evidence.
 
 Exact Gate Spot pair; independent on-chain identity is not established.
 
 PROJECT FUNDAMENTALS — evidence-labelled, not approval
-Use/value: Bittensor is an open-source protocol that powers a decentralized, blockchain-based machine learning network. Machine learning models train collab [PROVIDER_REPORTED_UNVERIFIED]
-Token value capture: UNKNOWN
-Supply circ/max: 11.73M/21M; FDV/cap: 1 [PROVIDER_REPORTED_UNVERIFIED].
+Use/value: Avalanche network utility: AVAX pays Primary Network fees and secures staking. [PRIMARY_DOCUMENTATION_REVIEWED_NOT_CORROBORATED]
+Token value capture: Primary Network fees are burned; staking rewards mint AVAX. Burning alone does not guarantee falling supply or price appreciation.
+Supply circ/max: 447M/720M; FDV/cap: 1.056 [PROVIDER_REPORTED_UNVERIFIED].
 Unlocks 30/90/365d, founder vesting, paying users and revenue: UNKNOWN.
-Context retrieved UTC: 2026-12-09T17:18:28.422514+00:00
+Context retrieved UTC: 2026-12-09T18:39:17.004597+00:00
 NEWS: NO_MATCH_IN_FETCHED_FEEDS (not safety or an entry signal).
 Coverage is limited; absence of a match is not a clean news check.
 
@@ -116,8 +77,47 @@ Coverage is limited; absence of a match is not a clean news check.
 
 ### Source observations
 
-- https://api.gateio.ws/api/v4/spot/currency_pairs/TAO_USDT | retrieved 2026-12-09T17:18:07.401102+00:00 | raw SHA-256 f70acfff555974baaa42723c4a6e1d832f6ae80c58c636d19b813801c6f9a1b4
-- https://api.gateio.ws/api/v4/spot/candlesticks?currency_pair=TAO_USDT&interval=4h&limit=1000 | retrieved 2026-12-09T17:18:08.256738+00:00 | raw SHA-256 e7bdb48f8e6dcd9c3616211705e334b6a68cc5e3199ec11db5036f919e0c79a1
+- https://api.gateio.ws/api/v4/spot/currency_pairs/AVAX_USDT | retrieved 2026-12-09T18:38:56.605865+00:00 | raw SHA-256 5c0c509f7de488b7d98edd2809d91f227789cb4e24bc83f36dbad97d0412e403
+- https://api.gateio.ws/api/v4/spot/candlesticks?currency_pair=AVAX_USDT&interval=4h&limit=1000 | retrieved 2026-12-09T18:38:57.655560+00:00 | raw SHA-256 564c13f9cbee24a10addc5090832ed0212f2a486c6673b5f1e56eb97674bc9c2
+
+Raw candles, project context and screening observations remain in the accompanying JSON reports.
+
+## BCH_USDT | 4h
+
+**RESEARCH_ONLY_NOT_APPROVED**
+
+| Item | Recorded evidence |
+|---|---|
+| Last closed candle | 190.23 USDT |
+| Conditional trigger reference | 193.68 USDT |
+| Invalidation reference | 162.22 USDT |
+| Volume / baseline | 1.763x |
+
+Require a fresh close/retest and volume; no entry or fill is inferred. Next closed candle and before acting; withdraw on invalidation or adverse evidence.
+
+Exact Gate Spot pair; independent on-chain identity is not established.
+
+PROJECT FUNDAMENTALS — evidence-labelled, not approval
+Use/value: Bitcoin Cash is a hard fork of Bitcoin with a protocol upgrade to fix on-chain capacity. Bitcoin Cash intends to be a Bitcoin without Segregated  [PROVIDER_REPORTED_UNVERIFIED]
+Token value capture: UNKNOWN
+Supply circ/max: 20.13M/21M; FDV/cap: 1 [PROVIDER_REPORTED_UNVERIFIED].
+Unlocks 30/90/365d, founder vesting, paying users and revenue: UNKNOWN.
+Context retrieved UTC: 2026-12-09T18:39:17.004597+00:00
+NEWS: NO_MATCH_IN_FETCHED_FEEDS (not safety or an entry signal).
+Coverage is limited; absence of a match is not a clean news check.
+
+### Outstanding evidence
+
+- Independent security/authority and sellability review
+- Adjusted beneficial ownership and pool controls where applicable
+- Primary/independent circulating supply and unlock evidence
+- Fresh order-specific fees, slippage and funded execution evidence
+- Strategy calibration; no validated profitability or success probability
+
+### Source observations
+
+- https://api.gateio.ws/api/v4/spot/currency_pairs/BCH_USDT | retrieved 2026-12-09T18:38:57.824556+00:00 | raw SHA-256 de366e9ec260461c31d08edc61317edbbdebb26e870c54619bec96cf68623e08
+- https://api.gateio.ws/api/v4/spot/candlesticks?currency_pair=BCH_USDT&interval=4h&limit=1000 | retrieved 2026-12-09T18:38:58.856126+00:00 | raw SHA-256 2a73bc44eee9e1c9be6c678c73c805da60136f061d4a852b94dd0e79955f0a20
 
 Raw candles, project context and screening observations remain in the accompanying JSON reports.
 
