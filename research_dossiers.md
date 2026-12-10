@@ -2,29 +2,29 @@
 
 Research only. No BUY approval, orders or assumed fills.
 
-Observed UTC: 2026-12-10T06:19:30.218788+00:00
+Observed UTC: 2026-12-10T07:40:32.757170+00:00
 
-## ALGO_USDT | 1d
+## DOT_USDT | 4h
 
 **RESEARCH_ONLY_NOT_APPROVED**
 
 | Item | Recorded evidence |
 |---|---|
-| Last closed candle | 0.0942 USDT |
-| Conditional trigger reference | 0.14 USDT |
-| Invalidation reference | 0.06917 USDT |
-| Volume / baseline | 1.803x |
+| Last closed candle | 0.5401 USDT |
+| Conditional trigger reference | 0.5461 USDT |
+| Invalidation reference | 0.5084 USDT |
+| Volume / baseline | 1.26x |
 
 Require a fresh close/retest and volume; no entry or fill is inferred. Next closed candle and before acting; withdraw on invalidation or adverse evidence.
 
 Exact Gate Spot pair; independent on-chain identity is not established.
 
 PROJECT FUNDAMENTALS — evidence-labelled, not approval
-Use/value: Algorand is a scalable, secure, and decentralized digital currency and smart contract platform. Its protocol uses a variation of Proof-of-Stake ( [PROVIDER_REPORTED_UNVERIFIED]
+Use/value: Polkadot is a platform that allows diverse blockchains to transfer messages, including value, in a trust-free fashion; sharing their unique featu [PROVIDER_REPORTED_UNVERIFIED]
 Token value capture: UNKNOWN
-Supply circ/max: 9.086B/10B; FDV/cap: 1 [PROVIDER_REPORTED_UNVERIFIED].
+Supply circ/max: 1.716B/2.1B; FDV/cap: 1 [PROVIDER_REPORTED_UNVERIFIED].
 Unlocks 30/90/365d, founder vesting, paying users and revenue: UNKNOWN.
-Context retrieved UTC: 2026-12-10T06:19:15.786407+00:00
+Context retrieved UTC: 2026-12-10T07:40:17.924285+00:00
 NEWS: NO_MATCH_IN_FETCHED_FEEDS (not safety or an entry signal).
 Coverage is limited; absence of a match is not a clean news check.
 
@@ -38,8 +38,8 @@ Coverage is limited; absence of a match is not a clean news check.
 
 ### Source observations
 
-- https://api.gateio.ws/api/v4/spot/currency_pairs/ALGO_USDT | retrieved 2026-12-10T06:19:06.493993+00:00 | raw SHA-256 805656cfeecd14beb125c19a1a48cf486edf2ce21ea3f7b850eacb6fc210c5e1
-- https://api.gateio.ws/api/v4/spot/candlesticks?currency_pair=ALGO_USDT&interval=1d&limit=1000 | retrieved 2026-12-10T06:19:07.985282+00:00 | raw SHA-256 1707745d9540924e542a02259f2b05b5487f5ca6ad7dfd0d8874f824344112f6
+- https://api.gateio.ws/api/v4/spot/currency_pairs/DOT_USDT | retrieved 2026-12-10T07:40:01.243671+00:00 | raw SHA-256 3a08a2d3b6f27b0c3a7bd37d35e381941f011af2476dea3397e7dbe568a00aad
+- https://api.gateio.ws/api/v4/spot/candlesticks?currency_pair=DOT_USDT&interval=4h&limit=1000 | retrieved 2026-12-10T07:40:01.963526+00:00 | raw SHA-256 0b0d6e3f59145dcf82bdff64dd6eb599d545e1debd7db438a03f7704ae538aa4
 
 Raw candles, project context and screening observations remain in the accompanying JSON reports.
 
