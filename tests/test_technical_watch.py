@@ -4,6 +4,7 @@ import json
 import pathlib
 import tempfile
 import unittest
+from unittest import mock
 from urllib.parse import urlsplit, parse_qs
 
 from altcoin_reversal_cli import run
@@ -86,6 +87,17 @@ class TechnicalWatchTests(unittest.TestCase):
         self.assertIn('Not validated, executable, or approved',sent[0])
         self.assertIn('Entry expires after 3 bars',sent[0])
         self.assertLessEqual(len(sent[0].encode('utf-16-le'))//2,3900)
+
+    def test_missing_paper_plan_does_not_drop_a_screened_alert(self):
+        report, fetch = fixture()
+        sent=[]
+        with mock.patch('strategy_lab.plan', return_value=None):
+            _, summary=self.deliver(report,fetch,sender=lambda text:sent.append(text) or True)
+        self.assertEqual(summary['suppressed'],{})
+        self.assertEqual(summary['delivered'],1)
+        self.assertNotIn('PAPER PLAN',sent[0])
+        self.assertIn('NOT APPROVED FOR PURCHASE',sent[0])
+        self.assertFalse(summary['buy_authorized'])
 
     def test_no_repeat_on_later_closed_candle_or_next_day_without_material_change(self):
         report, fetch = fixture()

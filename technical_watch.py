@@ -327,12 +327,12 @@ def message(row, research, screened):
         plan = strategy_lab.plan(row['pair'], 'reversal_baseline', candles, p)
         if plan:
             text += '\n\n🧪 PAPER RESEARCH PLAN (not a trade instruction)'
-        text += (f"\nEXPERIMENTAL PAPER PLAN {p['policy_id']}: next-bar buy-stop reference {plan['entry']:.8g}; "
-                     f"stop {plan['stop']:.8g}; hypothetical 2R target {plan['target']:.8g} USDT. "
-                     f"Entry expires after {p['entry_expiry_bars']} bars; hold at most {p['maximum_holding_bars']} bars. "
-                     'Assumed fee/slippage: 20/20 bps per side; costs reduce R. '
-                     'Paper risk 1% and allocation 10% of hypothetical equity; gaps can exceed planned loss. '
-                     'Not validated, executable, or approved. Target is a formula, not a price forecast.')
+            text += (f"\nEXPERIMENTAL PAPER PLAN {p['policy_id']}: next-bar buy-stop reference {plan['entry']:.8g}; "
+                         f"stop {plan['stop']:.8g}; hypothetical 2R target {plan['target']:.8g} USDT. "
+                         f"Entry expires after {p['entry_expiry_bars']} bars; hold at most {p['maximum_holding_bars']} bars. "
+                         'Assumed fee/slippage: 20/20 bps per side; costs reduce R. '
+                         'Paper risk 1% and allocation 10% of hypothetical equity; gaps can exceed planned loss. '
+                         'Not validated, executable, or approved. Target is a formula, not a price forecast.')
     if row['interval'] in ('1h', '4h') and research.get('conditional_plan'):
         plan = research['conditional_plan']
         text += '\n\n🧪 CONDITIONAL RESEARCH (not a trade instruction)'
