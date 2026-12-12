@@ -2,29 +2,29 @@
 
 Research only. No BUY approval, orders or assumed fills.
 
-Observed UTC: 2026-12-12T01:05:33.749793+00:00
+Observed UTC: 2026-12-12T02:26:08.191341+00:00
 
-## ALGO_USDT | 1d
+## LTC_USDT | 4h
 
 **RESEARCH_ONLY_NOT_APPROVED**
 
 | Item | Recorded evidence |
 |---|---|
-| Last closed candle | 0.10231 USDT |
-| Conditional trigger reference | 0.14 USDT |
-| Invalidation reference | 0.06917 USDT |
-| Volume / baseline | 2.054x |
+| Last closed candle | 38.67 USDT |
+| Conditional trigger reference | 40.68 USDT |
+| Invalidation reference | 34.32 USDT |
+| Volume / baseline | 1.708x |
 
 Require a fresh close/retest and volume; no entry or fill is inferred. Next closed candle and before acting; withdraw on invalidation or adverse evidence.
 
 Exact Gate Spot pair; independent on-chain identity is not established.
 
 PROJECT FUNDAMENTALS — evidence-labelled, not approval
-Use/value: Algorand is a scalable, secure, and decentralized digital currency and smart contract platform. Its protocol uses a variation of Proof-of-Stake ( [PROVIDER_REPORTED_UNVERIFIED]
+Use/value: Litecoin is a decentralized, peer-to-peer digital currency designed to enable instant, near-zero cost payments to individuals and merchants world [PROVIDER_REPORTED_UNVERIFIED]
 Token value capture: UNKNOWN
-Supply circ/max: 9.087B/10B; FDV/cap: 1 [PROVIDER_REPORTED_UNVERIFIED].
+Supply circ/max: 77.92M/84M; FDV/cap: 1 [PROVIDER_REPORTED_UNVERIFIED].
 Unlocks 30/90/365d, founder vesting, paying users and revenue: UNKNOWN.
-Context retrieved UTC: 2026-12-12T01:05:17.953740+00:00
+Context retrieved UTC: 2026-12-12T02:25:53.457838+00:00
 NEWS: NO_MATCH_IN_FETCHED_FEEDS (not safety or an entry signal).
 Coverage is limited; absence of a match is not a clean news check.
 
@@ -38,8 +38,8 @@ Coverage is limited; absence of a match is not a clean news check.
 
 ### Source observations
 
-- https://api.gateio.ws/api/v4/spot/currency_pairs/ALGO_USDT | retrieved 2026-12-12T01:05:07.524965+00:00 | raw SHA-256 805656cfeecd14beb125c19a1a48cf486edf2ce21ea3f7b850eacb6fc210c5e1
-- https://api.gateio.ws/api/v4/spot/candlesticks?currency_pair=ALGO_USDT&interval=1d&limit=1000 | retrieved 2026-12-12T01:05:08.333161+00:00 | raw SHA-256 18e8431130b7b51dc8f089467b9f131e9e61e7bf7e3e83912add63a9761b94d3
+- https://api.gateio.ws/api/v4/spot/currency_pairs/LTC_USDT | retrieved 2026-12-12T02:25:39.992301+00:00 | raw SHA-256 b823cd46666f5990dbc21636fef45f6b82b52fd325f3089d9cbd0185fc40c66a
+- https://api.gateio.ws/api/v4/spot/candlesticks?currency_pair=LTC_USDT&interval=4h&limit=1000 | retrieved 2026-12-12T02:25:40.787973+00:00 | raw SHA-256 8ff69f1554a60f4acfe98d82f04b3a6cb62801d3c493b7c6e64a00db22137eb4
 
 Raw candles, project context and screening observations remain in the accompanying JSON reports.
 
