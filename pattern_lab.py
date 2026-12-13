@@ -170,7 +170,13 @@ def reprice(dataset, fetch, now, *, max_batches=MAX_BATCHES_PER_RUN):
         for pool in pools:
             address = str(((pool or {}).get("attributes") or {}).get("address") or "")
             returned[address if network == "solana" else address.lower()] = pool
+        unasked = {a if network == "solana" else a.lower() for a in payload.get("unasked", ())}
         for key in batch:
+            address = key.split(":", 1)[1]
+            if (address if network == "solana" else address.lower()) in unasked:
+                # No provider answered for this pool: not missing, still due.
+                report["unasked"] = report.get("unasked", 0) + 1
+                continue
             report["attempted"] += 1
             row = dataset["rows"][key]
             address = key.split(":", 1)[1]

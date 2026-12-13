@@ -9,7 +9,9 @@ identity, liquidity and vanished-pool checks unchanged.
 
 Fail-safe rules:
 - Pools DexScreener does not return are re-asked from GeckoTerminal, never
-  treated as vanished on DexScreener's word alone.
+  treated as vanished on DexScreener's word alone. If that follow-up request
+  fails, they are listed under "unasked" (callers leave their state untouched)
+  and the DexScreener prices already obtained are kept.
 - Unknown networks, malformed responses and DexScreener errors fall back to the
   original GeckoTerminal request.
 - Only exact requested pair addresses are accepted; prices are never invented.
@@ -101,16 +103,20 @@ def make_fetch(dex_fetch, gecko_fetch, report=None):
         report["dexscreener_priced"] += len(pools)
         missing = [a for a in addresses if _norm(network, a) not in pools]
         data = list(pools.values())
-        if missing:
-            # Never let DexScreener's silence mark a pool vanished: ask GeckoTerminal.
-            # A GeckoTerminal failure propagates so the caller stops without state changes.
-            report["gecko_fallback_pools"] += len(missing)
+        if not missing:
+            return {"data": data}
+        # Never let DexScreener's silence mark a pool vanished: ask GeckoTerminal.
+        report["gecko_fallback_pools"] += len(missing)
+        try:
             fallback = gecko_fetch(f"https://api.geckoterminal.com/api/v2/networks/{network}/pools/multi/{','.join(missing)}")
             extra = fallback.get("data") if isinstance(fallback, dict) else None
             if not isinstance(extra, list):
                 raise ValueError("Malformed GeckoTerminal fallback response")
-            data.extend(extra)
-        return {"data": data}
+        except (OSError, ValueError):
+            # One throttled follow-up must not stop the other DexScreener batches.
+            report["gecko_fallback_errors"] = report.get("gecko_fallback_errors", 0) + 1
+            return {"data": data, "unasked": missing}
+        return {"data": data + extra}
 
     return fetch
 

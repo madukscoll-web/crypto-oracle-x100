@@ -2,6 +2,7 @@ import datetime as dt
 import unittest
 
 import dexscreener_prices as dp
+import pattern_lab as lab
 import signal_revisit as sr
 from oracle_http import ProviderRateLimited
 
@@ -52,8 +53,22 @@ class AdapterTests(unittest.TestCase):
 
         def limited(url):
             raise ProviderRateLimited("cooldown")
+        # Nothing was priced by either provider, so the caller must stop.
         with self.assertRaises(ProviderRateLimited):
-            dp.make_fetch(lambda url: {"pairs": []}, limited)(GT)
+            dp.make_fetch(dex_down, limited)(GT)
+
+    def test_failed_follow_up_keeps_dexscreener_prices_and_lists_unasked(self):
+        other = "0x9990000000000000000000000000000000000009"
+        url = f"{GT},{other}"
+
+        def limited(url):
+            raise ProviderRateLimited("cooldown")
+        for gecko in (limited, lambda url: {"errors": []}):
+            report = {}
+            payload = dp.make_fetch(lambda url: {"pairs": [pair()]}, gecko, report)(url)
+            self.assertEqual([p["attributes"]["address"] for p in payload["data"]], [POOL])
+            self.assertEqual(payload["unasked"], [other])
+            self.assertEqual(report["gecko_fallback_errors"], 1)
 
     def test_wrong_chain_unrequested_pair_and_bad_price_are_not_accepted(self):
         other = "0x9990000000000000000000000000000000000009"
@@ -96,6 +111,36 @@ class RevisitIntegrationTests(unittest.TestCase):
         report = sr.revisit(h, fetch, NOW, state)
         self.assertEqual(report["pool_not_returned"], 0)
         self.assertEqual(report["priced"], 1)
+
+    def test_unasked_pool_is_untouched_and_later_batches_are_still_priced(self):
+        eth = "0x" + "e" * 40
+        h, state = history(), {"pools": {}}
+        h[f"eth:{eth}"] = [{"at": (NOW - dt.timedelta(hours=1)).isoformat(), "token_address": TOKEN,
+                           "base_token_price_usd": 1.0, "key": f"eth:{eth}", "network": "eth"}]
+
+        def dex(url):  # DexScreener omits the older Base pool and knows the Ethereum one.
+            return {"pairs": [pair(address=eth, chain="ethereum")] if "/ethereum/" in url else []}
+
+        def limited(url):
+            raise ProviderRateLimited("cooldown")
+        report = sr.revisit(h, dp.make_fetch(dex, limited), NOW, state)
+        self.assertEqual((report["priced"], report["attempted"], report["unasked"], report["stopped"]),
+                         (1, 1, 1, None))
+        self.assertEqual(report["pool_not_returned"], 0)
+        self.assertNotIn(f"base:{POOL}", state["pools"])
+        self.assertEqual(len(h[f"base:{POOL}"]), 1)
+
+    def test_pattern_study_leaves_unasked_rows_due(self):
+        data = {"version": 1, "rows": {f"base:{POOL}": {
+            "t0": (NOW - dt.timedelta(hours=25)).isoformat(), "price0": 1.0, "token_address": TOKEN,
+            "features": {}, "obs": []}}}
+
+        def limited(url):
+            raise ProviderRateLimited("cooldown")
+        before = dict(data["rows"][f"base:{POOL}"])
+        report = lab.reprice(data, dp.make_fetch(lambda url: {"pairs": []}, limited), NOW)
+        self.assertEqual((report["due"], report["attempted"], report["unasked"]), (1, 0, 1))
+        self.assertEqual(data["rows"][f"base:{POOL}"], before)
 
 
 if __name__ == "__main__":
