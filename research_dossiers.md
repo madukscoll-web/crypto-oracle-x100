@@ -2,6 +2,6 @@
 
 Research only. No BUY approval, orders or assumed fills.
 
-Observed UTC: 2026-12-18T00:59:18.786862+00:00
+Observed UTC: 2026-12-18T02:21:10.983027+00:00
 
-No dossier passed this bounded replay. Reasons: {}
+No dossier passed this bounded replay. Reasons: {"Weak volume confirmation": 1}
