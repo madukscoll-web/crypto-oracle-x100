@@ -2,6 +2,6 @@
 
 Research only. No BUY approval, orders or assumed fills.
 
-Observed UTC: 2026-12-22T01:50:21.844182+00:00
+Observed UTC: 2026-12-22T03:10:19.406275+00:00
 
 No dossier passed this bounded replay. Reasons: {}
