@@ -11443,27 +11443,22 @@
       "strategy": "reversal_baseline",
       "policy_sha256": "fab6c56d031353ae8fe67005be5b6925fb6ca49e0ebad8b77b3c4bdf114bef66",
       "monitoring_started_at": 1793957848.292751,
-      "last_timestamp": 1798588800,
-      "last_candle_sha256": "2fc09a1ced402d52de2204c3b2b61e9239f3f7c3ec9e22359108198c2f03074d",
+      "last_timestamp": 1798675200,
+      "last_candle_sha256": "c41f1142ab59233f9da2f4693780121746d9c3912af7c6e778956a88b0f33be0",
       "account": {
-        "equity": 1000.0,
-        "pending": {
-          "strategy": "reversal_baseline",
-          "pair": "BNB_USDT",
-          "signal_at": 1798329600,
-          "entry": 475.9,
+        "equity": 999.8497382922654,
+        "pending": null,
+        "position": {
+          "entry": 476.85179999999997,
           "stop": 416.0,
           "target": 595.6999999999999,
-          "entry_type": "SIMULATED_BUY_STOP_NEXT_BAR_OR_LATER",
-          "expires_after_bars": 3,
-          "maximum_holding_bars": 10,
-          "target_basis": "Fixed experimental R multiple, not predicted resistance",
-          "buy_authorized": false,
-          "orders_allowed": false,
-          "age": 2,
-          "eligible_after": 1798424736.593134
+          "quantity": 0.1575559825238653,
+          "opened_at": 1798675200,
+          "age": 1,
+          "mae": -0.03743678853681576,
+          "entry_fee": 0.1502617077345474,
+          "signal_at": 1798329600
         },
-        "position": null,
         "events": [
           {
             "sequence": 0,
@@ -11494,6 +11489,18 @@
             },
             "previous_hash": "cd58381fd1460ca7779d4f23e86a26660616e1c267010522afbe301faba9cfee",
             "hash": "422c980b243d0874267bb9c29bc9c6c44a370a984f44ee2b0ed16ae50aa3189f"
+          },
+          {
+            "sequence": 2,
+            "kind": "OPEN",
+            "at": 1798675200,
+            "quantity": 0.1575559825238653,
+            "requested_quantity": 0.1575559825238653,
+            "entry": 476.85179999999997,
+            "remainder": "CANCELLED; no automatic later averaging",
+            "capacity_basis": "Assumed quote-volume participation, not observed depth",
+            "previous_hash": "422c980b243d0874267bb9c29bc9c6c44a370a984f44ee2b0ed16ae50aa3189f",
+            "hash": "419d4de41d48f4d231197070c5b3e6da84c4abac472e8a96a0bbc60ce0f0a380"
           }
         ],
         "trades": [],
@@ -11717,13 +11724,17 @@
           {
             "at": 1798588800,
             "equity": 1000.0
+          },
+          {
+            "at": 1798675200,
+            "equity": 997.4542656419957
           }
         ],
         "peak": 1000.0,
-        "maximum_drawdown": 0.0,
-        "turnover": 0.0,
-        "exposed_bars": 0,
-        "bars": 55
+        "maximum_drawdown": 0.0025457343580043146,
+        "turnover": 75.1308538672737,
+        "exposed_bars": 1,
+        "bars": 56
       }
     },
     "BNB_USDT|1d|trend_pullback|fab6c56d031353ae8fe67005be5b6925fb6ca49e0ebad8b77b3c4bdf114bef66": {
@@ -11732,8 +11743,8 @@
       "strategy": "trend_pullback",
       "policy_sha256": "fab6c56d031353ae8fe67005be5b6925fb6ca49e0ebad8b77b3c4bdf114bef66",
       "monitoring_started_at": 1793957848.292751,
-      "last_timestamp": 1798588800,
-      "last_candle_sha256": "2fc09a1ced402d52de2204c3b2b61e9239f3f7c3ec9e22359108198c2f03074d",
+      "last_timestamp": 1798675200,
+      "last_candle_sha256": "c41f1142ab59233f9da2f4693780121746d9c3912af7c6e778956a88b0f33be0",
       "account": {
         "equity": 1000.0,
         "pending": null,
@@ -11970,13 +11981,17 @@
           {
             "at": 1798588800,
             "equity": 1000.0
+          },
+          {
+            "at": 1798675200,
+            "equity": 1000.0
           }
         ],
         "peak": 1000.0,
         "maximum_drawdown": 0.0,
         "turnover": 0.0,
         "exposed_bars": 0,
-        "bars": 55
+        "bars": 56
       }
     },
     "BNB_USDT|1d|range_breakout|fab6c56d031353ae8fe67005be5b6925fb6ca49e0ebad8b77b3c4bdf114bef66": {
@@ -11985,8 +12000,8 @@
       "strategy": "range_breakout",
       "policy_sha256": "fab6c56d031353ae8fe67005be5b6925fb6ca49e0ebad8b77b3c4bdf114bef66",
       "monitoring_started_at": 1793957848.292751,
-      "last_timestamp": 1798588800,
-      "last_candle_sha256": "2fc09a1ced402d52de2204c3b2b61e9239f3f7c3ec9e22359108198c2f03074d",
+      "last_timestamp": 1798675200,
+      "last_candle_sha256": "c41f1142ab59233f9da2f4693780121746d9c3912af7c6e778956a88b0f33be0",
       "account": {
         "equity": 1000.0,
         "pending": null,
@@ -12223,13 +12238,17 @@
           {
             "at": 1798588800,
             "equity": 1000.0
+          },
+          {
+            "at": 1798675200,
+            "equity": 1000.0
           }
         ],
         "peak": 1000.0,
         "maximum_drawdown": 0.0,
         "turnover": 0.0,
         "exposed_bars": 0,
-        "bars": 55
+        "bars": 56
       }
     },
     "DOT_USDT|1d|reversal_baseline|fab6c56d031353ae8fe67005be5b6925fb6ca49e0ebad8b77b3c4bdf114bef66": {
@@ -12901,8 +12920,8 @@
       "strategy": "reversal_baseline",
       "policy_sha256": "fab6c56d031353ae8fe67005be5b6925fb6ca49e0ebad8b77b3c4bdf114bef66",
       "monitoring_started_at": 1793957848.292751,
-      "last_timestamp": 1798588800,
-      "last_candle_sha256": "0daa842791f9eb5b3631d941c60f55c774eaaf5aa69beedfc24a985c35552731",
+      "last_timestamp": 1798675200,
+      "last_candle_sha256": "9cb402d02ebd1879bd79ca7628ca1974c0f0352132c3f723368e05e9983cac40",
       "account": {
         "equity": 1000.0,
         "pending": null,
@@ -13139,13 +13158,17 @@
           {
             "at": 1798588800,
             "equity": 1000.0
+          },
+          {
+            "at": 1798675200,
+            "equity": 1000.0
           }
         ],
         "peak": 1000.0,
         "maximum_drawdown": 0.0,
         "turnover": 0.0,
         "exposed_bars": 0,
-        "bars": 55
+        "bars": 56
       }
     },
     "ETH_USDT|1d|trend_pullback|fab6c56d031353ae8fe67005be5b6925fb6ca49e0ebad8b77b3c4bdf114bef66": {
@@ -13154,8 +13177,8 @@
       "strategy": "trend_pullback",
       "policy_sha256": "fab6c56d031353ae8fe67005be5b6925fb6ca49e0ebad8b77b3c4bdf114bef66",
       "monitoring_started_at": 1793957848.292751,
-      "last_timestamp": 1798588800,
-      "last_candle_sha256": "0daa842791f9eb5b3631d941c60f55c774eaaf5aa69beedfc24a985c35552731",
+      "last_timestamp": 1798675200,
+      "last_candle_sha256": "9cb402d02ebd1879bd79ca7628ca1974c0f0352132c3f723368e05e9983cac40",
       "account": {
         "equity": 1000.0,
         "pending": null,
@@ -13392,13 +13415,17 @@
           {
             "at": 1798588800,
             "equity": 1000.0
+          },
+          {
+            "at": 1798675200,
+            "equity": 1000.0
           }
         ],
         "peak": 1000.0,
         "maximum_drawdown": 0.0,
         "turnover": 0.0,
         "exposed_bars": 0,
-        "bars": 55
+        "bars": 56
       }
     },
     "ETH_USDT|1d|range_breakout|fab6c56d031353ae8fe67005be5b6925fb6ca49e0ebad8b77b3c4bdf114bef66": {
@@ -13407,8 +13434,8 @@
       "strategy": "range_breakout",
       "policy_sha256": "fab6c56d031353ae8fe67005be5b6925fb6ca49e0ebad8b77b3c4bdf114bef66",
       "monitoring_started_at": 1793957848.292751,
-      "last_timestamp": 1798588800,
-      "last_candle_sha256": "0daa842791f9eb5b3631d941c60f55c774eaaf5aa69beedfc24a985c35552731",
+      "last_timestamp": 1798675200,
+      "last_candle_sha256": "9cb402d02ebd1879bd79ca7628ca1974c0f0352132c3f723368e05e9983cac40",
       "account": {
         "equity": 1000.0,
         "pending": null,
@@ -13645,13 +13672,17 @@
           {
             "at": 1798588800,
             "equity": 1000.0
+          },
+          {
+            "at": 1798675200,
+            "equity": 1000.0
           }
         ],
         "peak": 1000.0,
         "maximum_drawdown": 0.0,
         "turnover": 0.0,
         "exposed_bars": 0,
-        "bars": 55
+        "bars": 56
       }
     },
     "FIL_USDT|1d|reversal_baseline|fab6c56d031353ae8fe67005be5b6925fb6ca49e0ebad8b77b3c4bdf114bef66": {
