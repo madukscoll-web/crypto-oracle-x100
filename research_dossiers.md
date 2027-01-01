@@ -2,32 +2,71 @@
 
 Research only. No BUY approval, orders or assumed fills.
 
-Observed UTC: 2027-01-01T16:39:09.584796+00:00
+Observed UTC: 2027-01-01T17:57:34.257077+00:00
 
-## SOL_USDT | 1d
+## BNB_USDT | 1d
 
 **RESEARCH_ONLY_NOT_APPROVED**
 
 | Item | Recorded evidence |
 |---|---|
-| Last closed candle | 59.82 USDT |
-| Conditional trigger reference | 62.67 USDT |
-| Invalidation reference | 52.97 USDT |
-| Volume / baseline | 1.37x |
+| Last closed candle | 463.5 USDT |
+| Conditional trigger reference | 475.9 USDT |
+| Invalidation reference | 416.0 USDT |
+| Volume / baseline | 1.256x |
 
 Require a fresh close/retest and volume; no entry or fill is inferred. Next closed candle and before acting; withdraw on invalidation or adverse evidence.
 
 Exact Gate Spot pair; independent on-chain identity is not established.
 
 PROJECT FUNDAMENTALS — evidence-labelled, not approval
-Use/value: Solana is a high-performance Layer 1 blockchain designed for mass adoption by providing a fast, secure, and low-cost environment for decentralize [PROVIDER_REPORTED_UNVERIFIED]
-Token value capture: UNKNOWN
-Supply circ/max: 597M/UNKNOWN; FDV/cap: 1.072 [PROVIDER_REPORTED_UNVERIFIED].
+Use/value: BNB pays BNB Smart Chain execution fees and is used for network staking. [PRIMARY_DOCUMENTATION_REVIEWED_NOT_CORROBORATED]
+Token value capture: Validators receive transaction-fee rewards. Network activity is not a guaranteed dividend or return for every BNB holder.
+Supply circ/max: 131.5M/200M; FDV/cap: 1 [PROVIDER_REPORTED_UNVERIFIED].
 Unlocks 30/90/365d, founder vesting, paying users and revenue: UNKNOWN.
-Context retrieved UTC: 2027-01-01T16:38:53.668159+00:00
+Context retrieved UTC: 2027-01-01T17:57:18.091994+00:00
+NEWS: IDENTITY_OR_FEED_UNAVAILABLE (not safety or an entry signal).
+Coverage is limited; absence of a match is not a clean news check.
+
+### Outstanding evidence
+
+- Independent security/authority and sellability review
+- Adjusted beneficial ownership and pool controls where applicable
+- Primary/independent circulating supply and unlock evidence
+- Fresh order-specific fees, slippage and funded execution evidence
+- Strategy calibration; no validated profitability or success probability
+
+### Source observations
+
+- https://api.gateio.ws/api/v4/spot/currency_pairs/BNB_USDT | retrieved 2027-01-01T17:57:07.313070+00:00 | raw SHA-256 83f31f03e952b2f15164ef18300d4f669bbc9e260725e74f2e3e0db7a4cdb547
+- https://api.gateio.ws/api/v4/spot/candlesticks?currency_pair=BNB_USDT&interval=1d&limit=1000 | retrieved 2027-01-01T17:57:08.382984+00:00 | raw SHA-256 0f16b27f43ec32dc92cf6e54ad37e525e9d8e77a2582b67e2703d767b71beee8
+
+Raw candles, project context and screening observations remain in the accompanying JSON reports.
+
+## ETH_USDT | 1d
+
+**WITHHELD_ADVERSE_FINDING**
+
+| Item | Recorded evidence |
+|---|---|
+| Last closed candle | 1599.65 USDT |
+| Conditional trigger reference | 1625.65 USDT |
+| Invalidation reference | 1304.29 USDT |
+| Volume / baseline | 1.035x |
+
+Require a fresh close/retest and volume; no entry or fill is inferred. Next closed candle and before acting; withdraw on invalidation or adverse evidence.
+
+Exact Gate Spot pair; independent on-chain identity is not established.
+
+PROJECT FUNDAMENTALS — evidence-labelled, not approval
+Use/value: Ethereum is a global, open-source platform for decentralized applications. In other words, it is a decentralized blockchain platform that enables [PROVIDER_REPORTED_UNVERIFIED]
+Token value capture: UNKNOWN
+Supply circ/max: 122.4M/UNKNOWN; FDV/cap: 1 [PROVIDER_REPORTED_UNVERIFIED].
+Unlocks 30/90/365d, founder vesting, paying users and revenue: UNKNOWN.
+Context retrieved UTC: 2027-01-01T17:57:18.091994+00:00
 NEWS: POSSIBLE_NAME_MATCH (not safety or an entry signal).
-CoinDesk: Coinbase says Solana deposit bug behind $87.5 million hack of corporate funds
-2026-12-30T15:11:40+00:00 | https://www.coindesk.com/business/2026/12/30/coinbase-says-solana-deposit-bug-behind-usd87-5-million-hack-of-corporate-funds
+Cointelegraph: Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk
+2026-12-31T16:59:29+00:00 | https://cointelegraph.com/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk
 Name match only; contract/catalyst and price reaction unverified.
 
 ### Outstanding evidence
@@ -40,32 +79,32 @@ Name match only; contract/catalyst and price reaction unverified.
 
 ### Source observations
 
-- https://api.gateio.ws/api/v4/spot/currency_pairs/SOL_USDT | retrieved 2027-01-01T16:38:43.177907+00:00 | raw SHA-256 60dc12ce09d5f8c46aae37689683d4f955479b283b9f42e087549f7fe790c209
-- https://api.gateio.ws/api/v4/spot/candlesticks?currency_pair=SOL_USDT&interval=1d&limit=1000 | retrieved 2027-01-01T16:38:44.042157+00:00 | raw SHA-256 7c88826c28c6ff300c9c871afc6d49ba4fba34eb8285c6b7f594a48d7587a946
+- https://api.gateio.ws/api/v4/spot/currency_pairs/ETH_USDT | retrieved 2027-01-01T17:57:08.684706+00:00 | raw SHA-256 285402c02539b4ae44ff265ac0258c44987f23799479a8d58cf5106044ddd152
+- https://api.gateio.ws/api/v4/spot/candlesticks?currency_pair=ETH_USDT&interval=1d&limit=1000 | retrieved 2027-01-01T17:57:09.662205+00:00 | raw SHA-256 40d915ce13414b2ce2ac295678608ca3bcd134e5ef20fe92668f4f97dde4de98
 
 Raw candles, project context and screening observations remain in the accompanying JSON reports.
 
-## UNI_USDT | 1d
+## ADA_USDT | 4h
 
-**WITHHELD_ADVERSE_FINDING**
+**RESEARCH_ONLY_NOT_APPROVED**
 
 | Item | Recorded evidence |
 |---|---|
-| Last closed candle | 4.798 USDT |
-| Conditional trigger reference | 4.967 USDT |
-| Invalidation reference | 3.653 USDT |
-| Volume / baseline | 1.495x |
+| Last closed candle | 0.12923 USDT |
+| Conditional trigger reference | 0.13156 USDT |
+| Invalidation reference | 0.12109 USDT |
+| Volume / baseline | 2.111x |
 
 Require a fresh close/retest and volume; no entry or fill is inferred. Next closed candle and before acting; withdraw on invalidation or adverse evidence.
 
 Exact Gate Spot pair; independent on-chain identity is not established.
 
 PROJECT FUNDAMENTALS — evidence-labelled, not approval
-Use/value: UNI is the governance token for Uniswap, an Automated Market Marker DEX on the Ethereum blockchain. The UNI token allows token holders to partici [PROVIDER_REPORTED_UNVERIFIED]
+Use/value: Cardano is a blockchain platform built on academic research that enables smart contracts and decentralized applications while using significantly [PROVIDER_REPORTED_UNVERIFIED]
 Token value capture: UNKNOWN
-Supply circ/max: 605.2M/1B; FDV/cap: 1.46 [PROVIDER_REPORTED_UNVERIFIED].
+Supply circ/max: 37.63B/45B; FDV/cap: 1.196 [PROVIDER_REPORTED_UNVERIFIED].
 Unlocks 30/90/365d, founder vesting, paying users and revenue: UNKNOWN.
-Context retrieved UTC: 2027-01-01T16:38:53.668159+00:00
+Context retrieved UTC: 2027-01-01T17:57:18.091994+00:00
 NEWS: NO_MATCH_IN_FETCHED_FEEDS (not safety or an entry signal).
 Coverage is limited; absence of a match is not a clean news check.
 
@@ -79,8 +118,8 @@ Coverage is limited; absence of a match is not a clean news check.
 
 ### Source observations
 
-- https://api.gateio.ws/api/v4/spot/currency_pairs/UNI_USDT | retrieved 2027-01-01T16:38:46.671680+00:00 | raw SHA-256 47b6df366be6bcad494354122931165c5abdb8b6823fe9b172a2093db94da09c
-- https://api.gateio.ws/api/v4/spot/candlesticks?currency_pair=UNI_USDT&interval=1d&limit=1000 | retrieved 2027-01-01T16:38:47.499971+00:00 | raw SHA-256 ec155d285f5339e76c6ea1fb6dada7531a298cb427a2733904620f977f72a1a8
+- https://api.gateio.ws/api/v4/spot/currency_pairs/ADA_USDT | retrieved 2027-01-01T17:56:55.255242+00:00 | raw SHA-256 d35b8c2bc1ac0728a03e8052c3b7ede4282e80b4db9d3853f14dbb21bd88a31c
+- https://api.gateio.ws/api/v4/spot/candlesticks?currency_pair=ADA_USDT&interval=4h&limit=1000 | retrieved 2027-01-01T17:56:56.487304+00:00 | raw SHA-256 9ecde6b10b39553c930a15924e7b82c0255534e47f834b71a94ed1765a8d1bb6
 
 Raw candles, project context and screening observations remain in the accompanying JSON reports.
 
